@@ -46,7 +46,7 @@ Lo que se guarda como borrador no sale en la web: hay que presionar «Publicar»
    npx sanity login
    npm run cargar
    ```
-3. `npm run dev` abre el panel en `localhost:3333`. `npm run deploy` lo publica en una dirección `.sanity.studio`, para entrar desde cualquier lugar.
+3. `npm run dev` abre el panel en `localhost:3333`. `npm run deploy` publica sus mejoras en [moche-panel.sanity.studio](https://moche-panel.sanity.studio/).
 4. De vuelta en la carpeta principal, `npm run traer` trae lo publicado. `npm run build` y `npm run vista` ya lo hacen solos.
 
 Mientras no haya Project ID, la web usa el contenido guardado en `src/data/contenido.json`.
