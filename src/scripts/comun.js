@@ -61,15 +61,28 @@ export function ponEstados(raiz = document) {
 
 // ---------- WhatsApp: el botón flotante y cualquier enlace que pida elegir local
 const panel = $('#wa-panel'), HOLA = 'Hola, vengo de la web y quisiera hacer una consulta.';
+const conPopover = 'showPopover' in panel; // iOS 16 y anteriores no lo tienen
 function mensaje(txt) {
   $$('a', panel).forEach(a => { const l = locales[a.dataset.k]; a.href = l.wa ? `https://wa.me/${l.wa}?text=${encodeURIComponent(txt || HOLA)}` : marcar(l.tel); });
 }
-export function abreWa(txt) { mensaje(txt); ponEstados(panel); panel.showPopover(); $('a', panel).focus({ preventScroll: true }); }
+function muestra(si) {
+  if (conPopover) return panel[si ? 'showPopover' : 'hidePopover']();
+  // se abre cuando ya terminó el clic, para que ese mismo clic no cuente como tocar fuera
+  setTimeout(() => { panel.classList.toggle('abierto', si); $('.wa').setAttribute('aria-expanded', si); });
+}
+export function abreWa(txt) { mensaje(txt); ponEstados(panel); muestra(true); $('a', panel).focus({ preventScroll: true }); }
 export function iniciaWa() {
   let pedido = false;
   mensaje(); ponEstados(panel);
   panel.addEventListener('toggle', e => { $('.wa').setAttribute('aria-expanded', e.newState === 'open'); if (e.newState === 'closed') setTimeout(() => { if (!panel.matches(':popover-open')) mensaje(); }, 400); });
-  document.addEventListener('click', e => { const b = e.target.closest('[data-wa]'); if (b) abreWa(b.dataset.wa); });
-  panel.addEventListener('click', e => { if (e.target.closest('a')) panel.hidePopover(); });
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-wa]');
+    if (b) abreWa(b.dataset.wa);
+    else if (!conPopover && !panel.contains(e.target)) {
+      const abierto = panel.matches('.abierto');
+      if (abierto || e.target.closest('.wa')) { mensaje(); muestra(!abierto); }
+    }
+  });
+  panel.addEventListener('click', e => { if (e.target.closest('a')) muestra(false); });
   if (!quieto) gsap.from('.wa', { scale: 0, rotate: -90, duration: .9, delay: 1.5, ease: 'back.out(1.6)', clearProps: 'all' });
 }

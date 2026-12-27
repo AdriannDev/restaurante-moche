@@ -88,5 +88,6 @@ export function iniciaRuta(f) {
     ir(p, h);
   });
   addEventListener('popstate', e => { const { p, h } = lee(location.href); ir(p, h, { atras: true, y: e.state?.y ?? 0 }); });
-  addEventListener('scrollend', () => { if (!ocupado) try { history.replaceState({ y: scrollY }, ''); } catch { /* visor sin historial */ } });
+  // al recargar se vuelve al mismo sitio; pagehide cubre a los navegadores sin scrollend
+  for (const t of ['scrollend', 'pagehide']) addEventListener(t, () => { if (!ocupado) try { history.replaceState({ y: scrollY }, ''); } catch { /* visor sin historial */ } });
 }

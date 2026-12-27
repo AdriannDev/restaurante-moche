@@ -28,7 +28,7 @@ const cuerpo = adapta(base.slice(base.indexOf('<body>') + 6, base.indexOf('</bod
 const icono = `data:image/png;base64,${b64('/favicon.png')}`;
 
 const salida = `<!doctype html>
-<html lang="es-PE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="es-PE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${titulos['/']}</title><meta name="robots" content="noindex"><meta name="theme-color" content="#170e0a"><link rel="icon" href="${icono}">
 <style>${css}</style></head><body>${cuerpo}
 ${RUTAS.map(r => `<template data-pagina-de="${r}">${principal[r]}</template>`).join('\n')}

@@ -55,6 +55,10 @@ export default function locales(e, { lenis, bajar }) {
   e.on(e.$('.pedido'), 'change', arma);
   e.on(window, 'resize', ajusta);
   e.on(e.raiz, 'click', v => { const k = v.target.dataset?.l; if (k) { rl.value = k; arma(); } });
+  // en celular, el botón flotante se aparta en la reserva, que ya tiene el suyo
+  const flota = document.querySelector('.wa');
+  e.ve(e.$('.reserva'), si => flota.classList.toggle('fuera', si));
+  e.alSalir(() => flota.classList.remove('fuera'));
   const abierta = sedes.findIndex(d => d.open);
   if (abierta > 0) rl.value = abierta;
   arma();
