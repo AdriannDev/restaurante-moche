@@ -23,12 +23,12 @@ export const restaurantes = locales.map(l => ({
   priceRange: GASTO,
   telephone: marcar(l.tel).slice(4),
   address: { '@type': 'PostalAddress', streetAddress: l.dir, addressLocality: distrito(l), addressRegion: 'Lima', addressCountry: 'PE' },
-  geo: { '@type': 'GeoCoordinates', latitude: l.geo[0], longitude: l.geo[1] },
+  geo: l.geo && { '@type': 'GeoCoordinates', latitude: l.geo[0], longitude: l.geo[1] },
   hasMap: comoLlegar(l),
   menu: url('/carta/'),
   hasMenu: { '@id': url('/carta/#carta') },
   acceptsReservations: true,
-  openingHoursSpecification: {
+  openingHoursSpecification: l.de && {
     '@type': 'OpeningHoursSpecification',
     dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
     opens: hora(l.de).padStart(5, '0'),

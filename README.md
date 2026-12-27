@@ -17,21 +17,51 @@ npm run build    # sitio listo para subir, en dist/
 npm run vista    # lo mismo y además moche.html, un solo archivo que se abre con doble clic
 ```
 
-Está hecha con Astro, GSAP y Lenis. No usa base de datos ni servidor propio.
+Está hecha con Astro, GSAP y Lenis. El contenido se maneja en Sanity.
 
 El PDF se arma con PDFKit cada vez que corre `npm run build`, con los mismos platos, precios y locales de la web: no hay que editarlo aparte.
 
-## Qué cambiar y dónde
+## Cambiar el contenido
+
+Platos, precios, fotos, locales, banners y textos se manejan en un panel de Sanity, que está en `panel/`. La web los trae antes de construirse, los guarda en `src/data/contenido.json` y descarga las fotos a `public/img`. Por eso sigue siendo un sitio rápido, sin servidor ni base de datos, y si Sanity falla la web publicada no se cae.
+
+| En el panel | Qué maneja |
+|---|---|
+| Carta por secciones | Secciones, y el orden de sus platos |
+| Todos los platos | Nombre, precio u opciones, descripción, foto y si se muestra |
+| Locales | Dirección, teléfonos, WhatsApp, horario, inauguración y mapa |
+| Banners | Avisos del inicio, con fechas para que aparezcan y se vayan solos |
+| Página de inicio | Portada, historia, fotos de la carta, fuego, postres y locales |
+| Datos generales | Lema, nota de precios, redes y foto de la página de locales |
+
+Lo que se guarda como borrador no sale en la web: hay que presionar «Publicar».
+
+### Conectar Sanity la primera vez
+
+1. Crear un proyecto en [sanity.io/manage](https://www.sanity.io/manage) con un dataset público llamado `production`, y poner su Project ID en `panel/proyecto.json`.
+2. Entrar y cargar lo que la web muestra hoy:
+   ```
+   cd panel
+   npm install
+   npx sanity login
+   npm run cargar
+   ```
+3. `npm run dev` abre el panel en `localhost:3333`. `npm run deploy` publica sus mejoras en [moche-panel.sanity.studio](https://moche-panel.sanity.studio/).
+4. De vuelta en la carpeta principal, `npm run traer` trae lo publicado. `npm run build` y `npm run vista` ya lo hacen solos.
+
+Mientras no haya Project ID, la web usa el contenido guardado en `src/data/contenido.json`.
+
+Cuando la web tenga hosting, crea en Sanity un webhook que avise al hosting con cada publicación. Así los cambios se verán solos, apenas termine de construirse la web.
+
+### Lo que se cambia en el código
 
 | Para cambiar | Archivo |
 |---|---|
-| Platos, precios y orden de las fotos del inicio | `src/data/carta.js` |
-| Direcciones, horarios, teléfonos y redes | `src/data/locales.js` |
-| Textos del inicio | `src/pages/index.astro` |
 | Segundos que dura cada foto de la portada | `DUR` en `src/scripts/inicio.js` |
 | Colores y estilos | `src/styles/global.css` |
-| Portada, fotos y diseño de la carta en PDF | `src/pdf/carta.js` |
-| Fotos: ponerlas en `fuentes/` y correr | `python3 fotos.py fuentes` |
+| Títulos y descripciones para Google | `titulo` y `descripcion` en `src/pages/` |
+
+`npm run prueba` comprueba que lo que sale del panel llegue bien a la web.
 
 ## Antes de publicarla
 

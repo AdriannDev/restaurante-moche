@@ -1,10 +1,11 @@
-// Arma la carta en PDF con los mismos datos de la web: si cambia un precio en data/carta.js, también cambia aquí.
+// Arma la carta en PDF con los mismos datos de la web: si cambia un precio en el panel, también cambia aquí.
 // Hoja A4 con letra grande, para leerla en el celular sin acercarla. Medidas en puntos (72 por pulgada).
 import path from 'node:path';
 import PDFDocument from 'pdfkit';
 import sharp from 'sharp';
+import contenido from '../data/contenido.json';
 import * as web from '../data/carta.js';
-import { locales as sedes, horario, marcar, comoLlegar, redes } from '../data/locales.js';
+import { locales as sedes, horario, fecha, marcar, comoLlegar, redes } from '../data/locales.js';
 import { iconos } from '../data/iconos.js';
 import { publicada, aviso, lema } from '../data/sitio.js';
 
@@ -18,7 +19,8 @@ const limpia = x => JSON.parse(JSON.stringify(x), (_, v) => (typeof v === 'strin
 const { secciones, carta, nota, foco } = limpia(web), locales = limpia(sedes);
 
 // Plato de la portada, y las dos fotos que no son de un plato: la de «Flameado al momento» y la del local.
-const TAPA = 'pulpo-a-la-parrilla', FUEGO = 'fuego', FACHADA = 'local';
+const { fuego, locales: puertas } = contenido.inicio;
+const TAPA = 'pulpo-a-la-parrilla', FUEGO = fuego.foto.i, FACHADA = puertas.foto.i;
 // Platos que ponen la foto en cada sección, por su id. El primer grupo la abre; los demás van en sus páginas siguientes.
 // Si uno sale de la carta o se queda sin foto, lo reemplaza otro de su sección. Una sección nueva no necesita estar aquí.
 const fotos = {
@@ -32,7 +34,11 @@ const fotos = {
   bar: [['algarrobina'], ['pisco-sour', 'tropical-moche', 'moche-mule']],
 };
 // Encuadre de las fotos que aquí necesitan otro distinto al de la web, por nombre de foto: si la foto cambia, se usa el de la web.
-const encuadre = { causa: '50% 47%', lomo: '54% 30%', algarrobina: '50% 34%', local: '50% 3%' };
+// La marca del final es la que pone traer.mjs a las fotos de Sanity.
+const encuadre = {
+  causa: '50% 47%', lomo: '54% 30%', algarrobina: '50% 34%', local: '50% 3%',
+  'causa-fe24e7d2': '50% 47%', 'lomo-fe45d369': '54% 30%', 'algarrobina-f6956855': '50% 34%', 'local-f06c7774': '50% 3%',
+};
 
 const platosDe = s => carta.filter(p => p.s === s.id);
 const opciones = p => (Array.isArray(p.p) ? p.p : []);
@@ -42,7 +48,7 @@ function parejos(l, n) {
   return Array.from({ length: Math.ceil(n) }, (_, k) => l.slice(corte(k), corte(k + 1)));
 }
 /** Pie de una foto: el plato, o los platos de esa sección, que se ven en ella. */
-const nombre = (i, platos) => (i === FUEGO ? 'Flameado al momento' : new Intl.ListFormat('es').format(platos.filter(p => p.i === i).map(p => p.n)));
+const nombre = (i, platos) => (i === FUEGO ? limpia(fuego.titulo) : new Intl.ListFormat('es').format(platos.filter(p => p.i === i).map(p => p.n)));
 /** Fotos de cada página de una sección: las elegidas arriba y, si hay más páginas, las de sus otros platos. */
 function fotosDe(s) {
   const suyos = platosDe(s).filter(p => p.i), [[primero] = [], ...filas] = fotos[s.id] ?? [];
@@ -250,7 +256,7 @@ async function arma() {
   const X2 = M + 176, ancho2 = W - M - X2; // columna de la dirección, el horario y los teléfonos
   const casas = locales.map(l => {
     const n = renglones('titular', 27, l.n, 164), d = l.d ? renglones('texto', 13, l.d, 164) : [];
-    const dir = renglones('texto', 14.5, l.dir, ancho2), abre = renglones('texto', 14.5, horario(l), ancho2);
+    const dir = renglones('texto', 14.5, l.dir, ancho2), abre = renglones('texto', 14.5, l.abre ? `Abre el ${fecha(l.abre)}. ${horario(l)}` : horario(l), ancho2);
     return { l, n, d, dir, abre, alto: Math.max(40 + (dir.length + abre.length) * 18, 14 + n.length * 28 + d.length * 17) };
   });
   sec = doc.struct('Sect', { title: 'Locales y reservas' });

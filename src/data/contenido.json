@@ -1,0 +1,1285 @@
+{
+ "inicio": {
+  "portada": [
+   "arroz-con-pato",
+   "pulpo-a-la-parrilla",
+   "shambar",
+   "chupe-de-langostinos",
+   "cabrito-a-la-nortena",
+   "causa-limena"
+  ],
+  "titulo": "Cocina trujillana en Lima",
+  "historia": {
+   "frase": [
+    "Desde 2004 servimos en Lima la comida del norte: cabrito ",
+    {
+     "i": "cabrito-fbf8bb6e",
+     "pos": "70% 62%"
+    },
+    " con frejoles, arroz con pato ",
+    {
+     "i": "pato-fff147e4",
+     "pos": "50% 62%"
+    },
+    ", ceviche ",
+    {
+     "i": "ceviche-f243627a",
+     "pos": "50% 72%"
+    },
+    " y, cada lunes, shámbar ",
+    {
+     "i": "shambar-f0cafa56",
+     "pos": "50% 58%"
+    },
+    "."
+   ],
+   "foto": {
+    "i": "chef-f4282406",
+    "pos": "50% 45%",
+    "alt": "Cocinero de Moche con un plato servido"
+   },
+   "relato": "Carlos Arqueros es de Trujillo y en Lima no encontraba la comida de su tierra. Entonces la trajo. Empezó con un recreo campestre en Huachipa y puso en la cocina a mujeres del pueblo de Moche. De ellas viene el nombre, y la sazón que hoy se sirve en cuatro distritos.",
+   "cita": "Consideré que en Lima se necesitaba conocer lo nuestro.",
+   "autor": "Carlos Arqueros, fundador. Entrevista en Perú21, 2021."
+  },
+  "muro": [
+   "arroz-con-pato",
+   "causa-limena",
+   "ceviche-carretillero",
+   "sopa-a-la-minuta",
+   "cabrito-a-la-nortena",
+   "ronda-fria",
+   "tropical-moche",
+   "causa-trujillana",
+   "lomo-saltado",
+   "pulpo-a-la-parrilla",
+   "cuy-frito",
+   "tiradito",
+   "arroz-con-mariscos",
+   "choncholi-de-pulpo",
+   "chupe-de-langostinos",
+   "lomo-con-fettuccini-a-la-huancaina",
+   "coctel-de-langostinos",
+   "hueveras-fritas",
+   "shambar",
+   "crema-volteada",
+   "pisco-sour"
+  ],
+  "otros": [
+   "frito-trujillano",
+   "timbal-de-langostinos",
+   "sangrecita",
+   "tacu-tacu-en-salsa-de-mariscos",
+   "cabrito-al-horno",
+   "cuy-guisado",
+   "jalea-mixta",
+   "algarrobina"
+  ],
+  "fuego": {
+   "titulo": "Flameado al momento",
+   "texto": "El lomo saltado pasa del fuego a tu mesa, con sus papas y su arroz.",
+   "foto": {
+    "i": "fuego-fa8e21d8",
+    "pos": "66% 60%",
+    "alt": "Cocinero de Moche flameando una sartén"
+   },
+   "plato": {
+    "i": "lomo-fe45d369",
+    "pos": "54% 34%",
+    "alt": "Lomo saltado: un trozo de lomo en el tenedor, sobre la cebolla, el ají y las papas"
+   }
+  },
+  "postre": {
+   "titulo": "Deja sitio para el postre",
+   "texto": "Y para un brindis. La algarrobina se prepara con el jarabe de algarrobo, el árbol del bosque seco norteño.",
+   "fotos": [
+    {
+     "i": "crema-f85b748c",
+     "pos": "50% 55%",
+     "alt": "Caramelo cayendo sobre una crema volteada",
+     "n": "Crema volteada"
+    },
+    {
+     "i": "tropical-fa7ef640",
+     "pos": "50% 40%",
+     "alt": "Copa del cóctel Tropical Moche",
+     "n": "Tropical Moche"
+    },
+    {
+     "i": "algarrobina-f6956855",
+     "pos": "50% 45%",
+     "alt": "Copa de algarrobina",
+     "n": "Algarrobina"
+    }
+   ]
+  },
+  "locales": {
+   "titulo": "De Trujillo a Lima",
+   "texto": "Elige tu local, mira cómo llegar y reserva por WhatsApp.",
+   "foto": {
+    "i": "local-f06c7774",
+    "pos": "50% 30%",
+    "alt": "El equipo de Moche en la entrada del local de Miraflores"
+   }
+  }
+ },
+ "general": {
+  "lema": "Cocina trujillana en Lima desde 2004",
+  "redes": {
+   "instagram": "https://www.instagram.com/restaurantemoche/",
+   "facebook": "https://www.facebook.com/restaurantesmoche/"
+  },
+  "notaCarta": "Precios en soles. Cambian según el local: confírmalos al reservar.",
+  "fotoLocales": {
+   "i": "local-f06c7774",
+   "pos": "50% 24%",
+   "alt": "El equipo de Moche en la entrada del local de Miraflores"
+  }
+ },
+ "banners": [],
+ "locales": [
+  {
+   "id": "miraflores",
+   "n": "Miraflores",
+   "dir": "Av. República de Panamá 6451",
+   "geo": [
+    -12.12942,
+    -77.01785
+   ],
+   "de": 12,
+   "a": 18,
+   "tel": "908 855 116",
+   "fijo": "01 504 2786",
+   "wa": "51908855116",
+   "foto": "local-f06c7774"
+  },
+  {
+   "id": "san-isidro",
+   "n": "San Isidro",
+   "dir": "Av. Dos de Mayo 533",
+   "geo": [
+    -12.09144,
+    -77.03744
+   ],
+   "de": 11,
+   "a": 18,
+   "tel": "970 774 358",
+   "wa": "51970774358"
+  },
+  {
+   "id": "san-borja",
+   "n": "San Borja",
+   "dir": "Av. San Luis 2203",
+   "geo": [
+    -12.09363,
+    -76.99545
+   ],
+   "de": 11.5,
+   "a": 18,
+   "tel": "955 182 303",
+   "fijo": "01 226 1819",
+   "wa": "51955182303"
+  },
+  {
+   "id": "san-carlos",
+   "n": "San Carlos",
+   "d": "San Juan de Lurigancho",
+   "sigla": "SJL",
+   "dir": "Av. Próceres de la Independencia 2721",
+   "maps": "Restaurante Moche - San Carlos",
+   "geo": [
+    -11.98623,
+    -77.00774
+   ],
+   "de": 11.5,
+   "a": 18,
+   "tel": "955 154 712",
+   "fijo": "01 388 4994",
+   "wa": "51955154712"
+  },
+  {
+   "id": "chacarilla",
+   "n": "Chacarilla",
+   "d": "San Juan de Lurigancho",
+   "sigla": "SJL",
+   "dir": "Av. Próceres de la Independencia 665",
+   "maps": "Restaurante Moche Chacarilla",
+   "geo": [
+    -12.02069,
+    -77.00561
+   ],
+   "de": 12,
+   "a": 18,
+   "tel": "955 213 786",
+   "wa": "51955213786"
+  }
+ ],
+ "secciones": [
+  {
+   "id": "entradas",
+   "n": "Entradas",
+   "grupo": "Entradas",
+   "platos": [
+    {
+     "id": "causa-limena",
+     "n": "Causa limeña",
+     "p": [
+      [
+       "De pollo",
+       30
+      ],
+      [
+       "De langostinos",
+       35
+      ],
+      [
+       "De pulpo",
+       38
+      ]
+     ],
+     "i": "causa-fe24e7d2",
+     "d": "Papa amarilla y palta. La de la foto lleva pulpo a la parrilla."
+    },
+    {
+     "id": "causa-trujillana",
+     "n": "Causa trujillana",
+     "p": [
+      [
+       "Con filete de cojinova",
+       49
+      ],
+      [
+       "Con filete de corvina",
+       59
+      ]
+     ],
+     "i": "corvina-f54e9fa7",
+     "d": "Pescado dorado sobre papa amarilla, con huevo, aceituna y su ceviche al lado."
+    },
+    {
+     "id": "choncholi-de-pulpo",
+     "n": "Choncholí de pulpo",
+     "p": 45,
+     "i": "chonchocli-fdae14b5",
+     "d": "Pulpo a la brasa, papas doradas y choclo."
+    },
+    {
+     "id": "coctel-de-langostinos",
+     "n": "Cóctel de langostinos",
+     "p": 49,
+     "i": "coctel-f6182452",
+     "d": "Langostinos crocantes servidos en copa."
+    },
+    {
+     "id": "hueveras-fritas",
+     "n": "Hueveras fritas",
+     "p": 38,
+     "i": "huevera-fb083ced",
+     "d": "Con yuca, sarsa criolla y salsa de la casa."
+    },
+    {
+     "id": "sangrecita",
+     "n": "Sangrecita",
+     "i": "sangrecita-f67e0bc8",
+     "d": "Con yucas doradas y sarsa criolla."
+    },
+    {
+     "id": "papa-a-la-huancaina",
+     "n": "Papa a la huancaína",
+     "p": 25,
+     "d": "En crema de ají amarillo y queso."
+    },
+    {
+     "id": "leche-de-tigre",
+     "n": "Leche de tigre",
+     "p": [
+      [
+       "De cojinova",
+       28
+      ],
+      [
+       "De corvina",
+       35
+      ]
+     ]
+    },
+    {
+     "id": "leche-de-tigre-mixta",
+     "n": "Leche de tigre mixta",
+     "p": [
+      [
+       "De cojinova",
+       30
+      ],
+      [
+       "De corvina",
+       38
+      ]
+     ],
+     "d": "Con pescado y mariscos."
+    },
+    {
+     "id": "leche-de-tigre-de-la-casa",
+     "n": "Leche de tigre de la casa",
+     "p": [
+      [
+       "De cojinova",
+       30
+      ],
+      [
+       "De corvina",
+       38
+      ]
+     ],
+     "d": "Con zarandaja, la menestra del norte."
+    },
+    {
+     "id": "patita-en-fiambre",
+     "n": "Patita en fiambre",
+     "p": 38,
+     "d": "Servida fría, con yucas y sarsa criolla."
+    },
+    {
+     "id": "pulpo-al-olivo",
+     "n": "Pulpo al olivo",
+     "p": 49,
+     "d": "Láminas de pulpo en crema de aceituna."
+    },
+    {
+     "id": "cangrejo-reventado",
+     "n": "Cangrejo reventado",
+     "p": 69,
+     "d": "Picante de cangrejo con papas."
+    }
+   ]
+  },
+  {
+   "id": "ceviches",
+   "n": "Ceviches y tiraditos",
+   "corto": "Ceviches",
+   "grupo": "Entradas",
+   "platos": [
+    {
+     "id": "ceviche-de-pescado",
+     "n": "Ceviche de pescado",
+     "p": [
+      [
+       "De cojinova",
+       49
+      ],
+      [
+       "De corvina",
+       79
+      ]
+     ],
+     "i": "cevichehd-f9efdf7e",
+     "d": "Pescado fresco en limón, con cebolla roja, ají y culantro."
+    },
+    {
+     "id": "ceviche-carretillero",
+     "n": "Ceviche carretillero",
+     "i": "ceviche-f243627a",
+     "d": "Con chicharrón encima, choclo y camote."
+    },
+    {
+     "id": "tiradito",
+     "n": "Tiradito",
+     "p": [
+      [
+       "De cojinova",
+       59
+      ],
+      [
+       "De corvina",
+       79
+      ]
+     ],
+     "i": "tiradito-fe1e95a6",
+     "d": "Láminas finas que se bañan en leche de tigre al servir."
+    },
+    {
+     "id": "ronda-fria",
+     "n": "Ronda fría",
+     "p": [
+      [
+       "Para 3, con cojinova",
+       89
+      ],
+      [
+       "Para 3, con corvina",
+       99
+      ],
+      [
+       "Para 4, con cojinova",
+       129
+      ],
+      [
+       "Para 4, con corvina",
+       149
+      ]
+     ],
+     "i": "ronda-f723864f",
+     "d": "Ceviche, ceviche mixto y causa para compartir. La de 4 personas suma pulpo al olivo."
+    },
+    {
+     "id": "ceviche-mixto",
+     "n": "Ceviche mixto",
+     "p": [
+      [
+       "De cojinova",
+       59
+      ],
+      [
+       "De corvina",
+       79
+      ]
+     ],
+     "d": "Pescado y mariscos."
+    },
+    {
+     "id": "ceviche-nortenazo",
+     "n": "Ceviche norteñazo",
+     "p": [
+      [
+       "De cojinova",
+       59
+      ],
+      [
+       "De corvina",
+       79
+      ]
+     ],
+     "d": "Mixto, al estilo de Piura."
+    },
+    {
+     "id": "manjar-de-los-dioses",
+     "n": "Manjar de los dioses",
+     "p": [
+      [
+       "De cojinova",
+       59
+      ],
+      [
+       "De corvina",
+       79
+      ]
+     ],
+     "d": "Ceviche en copa, cortado como tiradito."
+    },
+    {
+     "id": "tiradito-tres-ajies",
+     "n": "Tiradito tres ajíes",
+     "p": [
+      [
+       "De cojinova",
+       59
+      ],
+      [
+       "De corvina",
+       79
+      ]
+     ]
+    },
+    {
+     "id": "tiradito-al-natural-con-pulpo",
+     "n": "Tiradito al natural con pulpo",
+     "p": [
+      [
+       "De cojinova",
+       59
+      ],
+      [
+       "De corvina",
+       79
+      ]
+     ]
+    },
+    {
+     "id": "ceviche-de-cangrejo",
+     "n": "Ceviche de cangrejo",
+     "p": 69
+    },
+    {
+     "id": "fuentes-medianas",
+     "n": "Fuentes medianas",
+     "p": [
+      [
+       "Ceviche de cojinova",
+       95
+      ],
+      [
+       "Ceviche mixto de cojinova",
+       99
+      ],
+      [
+       "Jalea mixta de cojinova",
+       99
+      ],
+      [
+       "Ceviche de corvina",
+       149
+      ],
+      [
+       "Ceviche mixto de corvina",
+       149
+      ],
+      [
+       "Jalea mixta de corvina",
+       149
+      ]
+     ],
+     "d": "Para compartir."
+    }
+   ]
+  },
+  {
+   "id": "sopas",
+   "n": "Sopas",
+   "grupo": "Sopas",
+   "platos": [
+    {
+     "id": "shambar",
+     "n": "Shámbar",
+     "p": [
+      [
+       "Plato entero",
+       35
+      ],
+      [
+       "Medio plato",
+       25
+      ]
+     ],
+     "i": "shambar-f0cafa56",
+     "d": "Trigo, menestras y cerdo. La sopa de los lunes en Trujillo."
+    },
+    {
+     "id": "chupe-de-langostinos",
+     "n": "Chupe de langostinos",
+     "p": 55,
+     "i": "chupe-f7bd684d",
+     "g": 1,
+     "d": "Cremoso, con queso fresco, papa, choclo y huevo."
+    },
+    {
+     "id": "sopa-a-la-minuta",
+     "n": "Sopa a la minuta",
+     "p": 38,
+     "i": "minuta-f59c8c8e",
+     "d": "Lomo fino picado, fideo delgado y leche. Lista al momento."
+    },
+    {
+     "id": "sopa-criolla",
+     "n": "Sopa criolla",
+     "p": 38,
+     "d": "Con lomo fino, fideo, ají panca y huevo."
+    },
+    {
+     "id": "chupe-de-pescado",
+     "n": "Chupe de pescado",
+     "p": [
+      [
+       "De cojinova",
+       55
+      ],
+      [
+       "De corvina",
+       69
+      ]
+     ]
+    },
+    {
+     "id": "chupe-de-camarones-de-rio",
+     "n": "Chupe de camarones de río",
+     "p": 79
+    },
+    {
+     "id": "parihuela",
+     "n": "Parihuela",
+     "p": [
+      [
+       "De cojinova",
+       59
+      ],
+      [
+       "De corvina",
+       79
+      ]
+     ],
+     "d": "Con pescado y mariscos."
+    },
+    {
+     "id": "dieta-de-pollo",
+     "n": "Dieta de pollo",
+     "p": 35,
+     "d": "Caldo ligero con pollo, verduras y fideo."
+    }
+   ]
+  },
+  {
+   "id": "casa",
+   "n": "Segundos de la casa",
+   "corto": "De la casa",
+   "grupo": "Fondos",
+   "platos": [
+    {
+     "id": "arroz-con-pato",
+     "n": "Arroz con pato",
+     "p": [
+      [
+       "Con hueso",
+       59
+      ],
+      [
+       "Deshuesado",
+       65
+      ]
+     ],
+     "i": "pato-fff147e4",
+     "g": 1,
+     "d": "Arroz verde de culantro, pato tierno y sarsa criolla."
+    },
+    {
+     "id": "cabrito-a-la-nortena",
+     "n": "Cabrito a la norteña",
+     "p": [
+      [
+       "Costilla y falda",
+       59
+      ],
+      [
+       "Pierna",
+       65
+      ],
+      [
+       "Deshuesado",
+       65
+      ]
+     ],
+     "i": "cabrito-fbf8bb6e",
+     "d": "Con frejoles, arroz y yuca."
+    },
+    {
+     "id": "cuy-frito",
+     "n": "Cuy frito",
+     "p": 65,
+     "i": "cuyfrito-f647a7f8",
+     "d": "Medio cuy de piel crocante, en ajiaco de papas."
+    },
+    {
+     "id": "cuy-guisado",
+     "n": "Cuy guisado",
+     "p": 65,
+     "i": "cuyguisado-fb3b4bd1",
+     "d": "Medio cuy en guiso espeso de papa amarilla, con arroz."
+    },
+    {
+     "id": "cabrito-al-horno",
+     "n": "Cabrito al horno",
+     "i": "cabritohorno-fafba928",
+     "d": "Dorado al horno con papas."
+    },
+    {
+     "id": "frito-trujillano",
+     "n": "Frito trujillano",
+     "i": "frito-f64b432b",
+     "d": "Chancho, yucas sancochadas y sarsa criolla. El desayuno de los domingos."
+    },
+    {
+     "id": "pato-guisado",
+     "n": "Pato guisado",
+     "p": [
+      [
+       "Con arroz y papa",
+       59
+      ],
+      [
+       "Con frejol",
+       65
+      ],
+      [
+       "Deshuesado",
+       69
+      ]
+     ]
+    },
+    {
+     "id": "seco-de-ternera",
+     "n": "Seco de ternera",
+     "p": 59,
+     "d": "Con arroz y frejol, o con tacu tacu."
+    },
+    {
+     "id": "tacu-tacu-con-cabrito",
+     "n": "Tacu tacu con cabrito",
+     "p": 69,
+     "d": "También con cabrito deshuesado."
+    },
+    {
+     "id": "lomito-saltado-con-frejol",
+     "n": "Lomito saltado con frejol",
+     "p": 59
+    },
+    {
+     "id": "filete-de-corvina-con-arroz-y-frejol",
+     "n": "Filete de corvina con arroz y frejol",
+     "p": 59
+    },
+    {
+     "id": "chicharron-de-cerdo-con-mote",
+     "n": "Chicharrón de cerdo con mote",
+     "p": 55
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "n": "Pescados y mariscos",
+   "corto": "Del mar",
+   "grupo": "Fondos",
+   "platos": [
+    {
+     "id": "pulpo-a-la-parrilla",
+     "n": "Pulpo a la parrilla",
+     "i": "pulpo-f2839305",
+     "g": 1,
+     "d": "Con vegetales salteados, en plancha caliente."
+    },
+    {
+     "id": "arroz-con-mariscos",
+     "n": "Arroz con mariscos",
+     "p": 59,
+     "i": "arrozmar-f6dfafa4",
+     "d": "Con pulpo, calamar y queso rallado."
+    },
+    {
+     "id": "jalea-mixta",
+     "n": "Jalea mixta",
+     "p": [
+      [
+       "De cojinova",
+       65
+      ],
+      [
+       "De corvina",
+       79
+      ]
+     ],
+     "i": "jalea-fe9e3561",
+     "d": "Pescado y mariscos crocantes, yuca y sarsa criolla."
+    },
+    {
+     "id": "tacu-tacu-en-salsa-de-mariscos",
+     "n": "Tacu tacu en salsa de mariscos",
+     "p": 59,
+     "i": "tacutacu-f4b1aede",
+     "d": "Frejol y arroz dorados, bañados en salsa marinera."
+    },
+    {
+     "id": "timbal-de-langostinos",
+     "n": "Timbal de langostinos",
+     "p": 59,
+     "i": "timbal-f2ca20d0",
+     "d": "Fettuccini con langostinos, gratinado con queso."
+    },
+    {
+     "id": "chaufa",
+     "n": "Chaufa",
+     "p": [
+      [
+       "De pescado",
+       49
+      ],
+      [
+       "De pescado y langostinos",
+       55
+      ],
+      [
+       "De mariscos",
+       55
+      ]
+     ],
+     "i": "chaufa-f377dc6e",
+     "d": "Arroz al wok con cebolla china. El de la foto es de mariscos."
+    },
+    {
+     "id": "filete-en-salsa-de-mariscos",
+     "n": "Filete en salsa de mariscos",
+     "i": "filete-fea96fa6",
+     "d": "Pescado con langostinos, vegetales y papas."
+    },
+    {
+     "id": "tacu-tacu-con-pulpo",
+     "n": "Tacu tacu con pulpo",
+     "p": 69,
+     "d": "Con pulpo a la parrilla y chimichurri."
+    },
+    {
+     "id": "cau-cau-de-mariscos",
+     "n": "Cau cau de mariscos",
+     "p": 55,
+     "d": "Con papa y ají amarillo."
+    },
+    {
+     "id": "tortilla-de-langostinos",
+     "n": "Tortilla de langostinos",
+     "p": 49
+    },
+    {
+     "id": "chicharron-de-pescado",
+     "n": "Chicharrón de pescado",
+     "p": [
+      [
+       "De cojinova",
+       55
+      ],
+      [
+       "De corvina",
+       69
+      ]
+     ],
+     "d": "Con yuca frita."
+    },
+    {
+     "id": "chicharron-de-calamar",
+     "n": "Chicharrón de calamar",
+     "p": 55,
+     "d": "Con yuca frita."
+    },
+    {
+     "id": "sudado",
+     "n": "Sudado",
+     "p": [
+      [
+       "De cojinova",
+       55
+      ],
+      [
+       "Mixto, de pescado y mariscos",
+       59
+      ],
+      [
+       "De corvina",
+       69
+      ]
+     ]
+    },
+    {
+     "id": "cojinova-a-la-plancha",
+     "n": "Cojinova a la plancha",
+     "p": 49,
+     "d": "Con arroz y ensalada, o con papas fritas."
+    },
+    {
+     "id": "cojinova-a-la-menier",
+     "n": "Cojinova a la menier",
+     "p": 55
+    },
+    {
+     "id": "cojinova-en-salsa-de-champinones",
+     "n": "Cojinova en salsa de champiñones",
+     "p": 55
+    },
+    {
+     "id": "corvina-a-la-plancha",
+     "n": "Corvina a la plancha",
+     "p": 69
+    },
+    {
+     "id": "corvina-a-la-parrilla",
+     "n": "Corvina a la parrilla",
+     "p": [
+      [
+       "Con fettuccini al pesto",
+       69
+      ],
+      [
+       "Con fettuccini al Alfredo",
+       79
+      ]
+     ]
+    },
+    {
+     "id": "corvina-a-lo-macho",
+     "n": "Corvina a lo macho",
+     "p": 89
+    },
+    {
+     "id": "pescado-entero-frito-o-sudado",
+     "n": "Pescado entero, frito o sudado",
+     "p": [
+      [
+       "Cachema",
+       69
+      ],
+      [
+       "Cabrilla",
+       79
+      ],
+      [
+       "Chita",
+       89
+      ]
+     ],
+     "d": "De 600 gramos."
+    },
+    {
+     "id": "chita-a-lo-macho",
+     "n": "Chita a lo macho",
+     "p": 99,
+     "d": "Entera, de 600 gramos."
+    }
+   ]
+  },
+  {
+   "id": "carnes",
+   "n": "Carnes, pollo y pastas",
+   "corto": "Carnes",
+   "grupo": "Fondos",
+   "platos": [
+    {
+     "id": "lomo-saltado",
+     "n": "Lomo saltado",
+     "p": 65,
+     "i": "lomo-fe45d369",
+     "d": "Lomo fino flameado al momento, con papas y arroz."
+    },
+    {
+     "id": "lomo-con-fettuccini-a-la-huancaina",
+     "n": "Lomo con fettuccini a la huancaína",
+     "p": 69,
+     "i": "lomohuanca-f5267872",
+     "d": "Lomo fino y pasta en salsa huancaína."
+    },
+    {
+     "id": "lomo-fino-a-la-parrilla",
+     "n": "Lomo fino a la parrilla",
+     "p": 69
+    },
+    {
+     "id": "risotto-andino-con-lomo-a-la-parrilla",
+     "n": "Risotto andino con lomo a la parrilla",
+     "p": 69,
+     "d": "Con huacatay y habas."
+    },
+    {
+     "id": "risotto-de-la-casa",
+     "n": "Risotto de la casa",
+     "p": 89,
+     "d": "Con camarones y conchas de abanico."
+    },
+    {
+     "id": "risotto",
+     "n": "Risotto",
+     "p": [
+      [
+       "Con langostinos",
+       59
+      ],
+      [
+       "Con camarones de río",
+       79
+      ]
+     ]
+    },
+    {
+     "id": "fettuccini-en-salsa-de-mariscos",
+     "n": "Fettuccini en salsa de mariscos",
+     "p": 55
+    },
+    {
+     "id": "fettuccini-al-pesto-con-pollo-a-la-parrilla",
+     "n": "Fettuccini al pesto con pollo a la parrilla",
+     "p": 49
+    },
+    {
+     "id": "fettuccini-al-alfredo",
+     "n": "Fettuccini al Alfredo",
+     "p": 39
+    },
+    {
+     "id": "pollo-a-la-plancha",
+     "n": "Pollo a la plancha",
+     "p": 48,
+     "d": "En crema al ajo, con vegetales salteados."
+    },
+    {
+     "id": "suprema-de-pollo",
+     "n": "Suprema de pollo",
+     "p": 48,
+     "d": "Con arroz y ensalada, o con papas fritas."
+    },
+    {
+     "id": "milanesa-de-pollo",
+     "n": "Milanesa de pollo",
+     "p": 45,
+     "d": "Con arroz y papas fritas."
+    },
+    {
+     "id": "chicharron-de-pollo",
+     "n": "Chicharrón de pollo",
+     "p": 49,
+     "d": "Con yucas doradas."
+    },
+    {
+     "id": "saltado-de-pollo",
+     "n": "Saltado de pollo",
+     "p": 49,
+     "d": "Con papas fritas."
+    },
+    {
+     "id": "chaufa-de-pollo",
+     "n": "Chaufa de pollo",
+     "p": 45
+    }
+   ]
+  },
+  {
+   "id": "postres",
+   "n": "Postres",
+   "grupo": "Postres y bar",
+   "platos": [
+    {
+     "id": "crema-volteada",
+     "n": "Crema volteada",
+     "p": 16,
+     "i": "crema-f85b748c",
+     "d": "Bañada en caramelo."
+    },
+    {
+     "id": "tres-leches",
+     "n": "Tres leches",
+     "p": 16
+    },
+    {
+     "id": "milhojas-de-fresa",
+     "n": "Milhojas de fresa",
+     "p": 16
+    },
+    {
+     "id": "dulce-de-calabaza",
+     "n": "Dulce de calabaza",
+     "p": 14
+    },
+    {
+     "id": "durazno-al-jugo",
+     "n": "Durazno al jugo",
+     "p": 14
+    },
+    {
+     "id": "helado",
+     "n": "Helado",
+     "p": 14,
+     "d": "Dos bolas."
+    },
+    {
+     "id": "panqueque",
+     "n": "Panqueque",
+     "p": [
+      [
+       "Con manjar",
+       30
+      ],
+      [
+       "Con helado",
+       35
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bar",
+   "n": "Bar y bebidas",
+   "corto": "Bar",
+   "grupo": "Postres y bar",
+   "nota": "Tomar bebidas alcohólicas en exceso es dañino.",
+   "platos": [
+    {
+     "id": "algarrobina",
+     "n": "Algarrobina",
+     "p": 25,
+     "i": "algarrobina-f6956855",
+     "d": "El cóctel cremoso del norte."
+    },
+    {
+     "id": "pisco-sour",
+     "n": "Pisco sour",
+     "p": 23,
+     "i": "pisco-f6d6a9bc",
+     "d": "Con su espuma y sus gotas de amargo."
+    },
+    {
+     "id": "tropical-moche",
+     "n": "Tropical Moche",
+     "i": "tropical-fa7ef640",
+     "d": "El cóctel de la casa."
+    },
+    {
+     "id": "moche-mule",
+     "n": "Moche Mule",
+     "i": "cocteles-f582aa3f",
+     "d": "Cóctel de la casa con anís y hierbabuena."
+    },
+    {
+     "id": "beso-norteno",
+     "n": "Beso Norteño",
+     "i": "cocteles-f582aa3f",
+     "d": "Cóctel de la casa con anís."
+    },
+    {
+     "id": "chilcano-de-pisco",
+     "n": "Chilcano de pisco",
+     "p": 23
+    },
+    {
+     "id": "calientito",
+     "n": "Calientito",
+     "p": 22,
+     "d": "Pisco con hierbas aromáticas."
+    },
+    {
+     "id": "cocteles-clasicos",
+     "n": "Cócteles clásicos",
+     "p": [
+      [
+       "Cuba libre",
+       22
+      ],
+      [
+       "Menta frappé",
+       22
+      ],
+      [
+       "Piña colada",
+       25
+      ],
+      [
+       "Daiquiri de durazno",
+       25
+      ],
+      [
+       "Huracán, de ron con piña y naranja",
+       25
+      ],
+      [
+       "Vodka tonic o con naranja",
+       25
+      ],
+      [
+       "Gin tonic o con ginger",
+       29
+      ]
+     ]
+    },
+    {
+     "id": "anis-y-whisky",
+     "n": "Anís y whisky",
+     "p": [
+      [
+       "Anís Nájar",
+       15
+      ],
+      [
+       "Anís del Mono",
+       20
+      ],
+      [
+       "Whisky etiqueta roja",
+       29
+      ],
+      [
+       "Whisky etiqueta negra",
+       35
+      ]
+     ]
+    },
+    {
+     "id": "chicha",
+     "n": "Chicha",
+     "p": [
+      [
+       "Vaso",
+       8
+      ],
+      [
+       "Jarra chica",
+       25
+      ],
+      [
+       "Jarra grande",
+       30
+      ]
+     ]
+    },
+    {
+     "id": "cerveza",
+     "n": "Cerveza",
+     "p": [
+      [
+       "Pilsen, 305 ml",
+       10
+      ],
+      [
+       "Cusqueña, 310 ml",
+       12
+      ]
+     ],
+     "d": "Cusqueña dorada, negra o de trigo."
+    },
+    {
+     "id": "agua-o-gaseosa-mediana",
+     "n": "Agua o gaseosa mediana",
+     "p": 7
+    },
+    {
+     "id": "cafe",
+     "n": "Café",
+     "p": 10
+    },
+    {
+     "id": "infusiones",
+     "n": "Infusiones",
+     "p": 8,
+     "d": "Té, anís o manzanilla."
+    }
+   ]
+  }
+ ],
+ "foco": {
+  "causa-fe24e7d2": "40% 60%",
+  "corvina-f54e9fa7": "50% 42%",
+  "chonchocli-fdae14b5": "50% 55%",
+  "coctel-f6182452": "50% 40%",
+  "huevera-fb083ced": "50% 55%",
+  "sangrecita-f67e0bc8": "50% 55%",
+  "cevichehd-f9efdf7e": "50% 50%",
+  "ceviche-f243627a": "50% 68%",
+  "tiradito-fe1e95a6": "60% 50%",
+  "ronda-f723864f": "50% 62%",
+  "shambar-f0cafa56": "48% 62%",
+  "chupe-f7bd684d": "45% 54%",
+  "minuta-f59c8c8e": "50% 40%",
+  "pato-fff147e4": "50% 62%",
+  "cabrito-fbf8bb6e": "78% 56%",
+  "cuyfrito-f647a7f8": "50% 60%",
+  "cuyguisado-fb3b4bd1": "50% 60%",
+  "cabritohorno-fafba928": "50% 50%",
+  "frito-f64b432b": "55% 45%",
+  "pulpo-f2839305": "52% 46%",
+  "arrozmar-f6dfafa4": "55% 50%",
+  "jalea-fe9e3561": "50% 50%",
+  "tacutacu-f4b1aede": "50% 50%",
+  "timbal-f2ca20d0": "50% 45%",
+  "chaufa-f377dc6e": "50% 50%",
+  "filete-fea96fa6": "40% 60%",
+  "lomo-fe45d369": "50% 60%",
+  "lomohuanca-f5267872": "40% 50%",
+  "crema-f85b748c": "50% 55%",
+  "algarrobina-f6956855": "50% 45%",
+  "pisco-f6d6a9bc": "50% 50%",
+  "tropical-fa7ef640": "50% 40%",
+  "cocteles-f582aa3f": "42% 50%",
+  "fuego-fa8e21d8": "66% 60%"
+ }
+}

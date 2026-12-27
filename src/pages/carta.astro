@@ -1,11 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import Foto from '../components/Foto.astro';
-import { secciones, carta, nota, mensajeDe } from '../data/carta.js';
+import { secciones, portada, plato, nota, mensajeDe } from '../data/carta.js';
 import { url, migas } from '../data/buscadores.js';
 import { cartaPDF } from '../pdf/carta.js';
 
-const deId = (s, n) => carta.find(p => p.s === s.id && p.n === n).id;
+const primero = plato(portada[0]);
 const oferta = (price, name) => ({ '@type': 'Offer', name, price, priceCurrency: 'PEN' });
 const menu = {
   '@type': 'Menu',
@@ -34,8 +34,8 @@ const peso = ((await cartaPDF()).length / 1e6).toFixed(1).replace('.', ',');
 
   <div class="mesa">
     <div class="mesa-foto" aria-hidden="true">
-      <Foto i="pato" pronto fetchpriority="high" sizes="(max-width:900px) 100vw, 50vw" class="capa" data-i="pato" />
-      <p class="leyenda">Arroz con pato</p>
+      <Foto i={primero.i} pronto fetchpriority="high" sizes="(max-width:900px) 100vw, 50vw" class="capa" data-i={primero.i} />
+      <p class="leyenda">{primero.n}</p>
     </div>
 
     <div class="mesa-lista">
@@ -54,7 +54,7 @@ const peso = ((await cartaPDF()).length / 1e6).toFixed(1).replace('.', ',');
           <h2>{s.n}</h2>
           <ul>
             {s.platos.map(p => (
-              <li class:list={['it', { con: p.i }]} id={deId(s, p.n)} data-i={p.i}>
+              <li class:list={['it', { con: p.i }]} id={p.id} data-i={p.i}>
                 <h3>{p.i ? <button type="button">{p.n}</button> : p.n}</h3>
                 {!Array.isArray(p.p) && <i class="puntos" aria-hidden="true"></i>}
                 {p.p > 0 && <data class="precio" value={p.p}>S/ {p.p}</data>}

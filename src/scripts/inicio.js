@@ -1,6 +1,6 @@
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { quieto, conRaton, cambiaFoto, esLunes } from './comun.js';
+import { quieto, conRaton, cambiaFoto, esLunes, hoy } from './comun.js';
 import { carta, portada, plato } from '../data/carta.js';
 import { abreFicha } from './ficha.js';
 
@@ -45,7 +45,7 @@ function hero(e) {
   e.on(sec, 'touchend', v => { const d = v.changedTouches[0].clientX - x0; if (Math.abs(d) > 45) abre(act + (d < 0 ? 1 : -1), ESPERA); }, { passive: true });
   e.ve(sec, si => { if (reloj) si ? reloj.play() : reloj.pause(); });
   e.alSalir(() => reloj?.kill());
-  abre(esLunes() ? portada.indexOf('shambar') : 0, DUR, true);
+  abre(esLunes() ? Math.max(0, portada.indexOf('shambar')) : 0, DUR, true);
   if (quieto) return;
   gsap.from(tiras, { yPercent: k => (k % 2 ? -101 : 101), duration: 1.2, stagger: .06, ease: 'expo.inOut' });
   gsap.to(e.$('.tiras'), { yPercent: 14, ease: 'none', scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom top', scrub: true } });
@@ -152,4 +152,10 @@ function fuegoYDulce(e) {
   });
 }
 
-export default function inicio(e) { hero(e); historia(e); muro(e); otros(e); fuegoYDulce(e); }
+/** Los banners con fechas se muestran solo en sus días, según la hora de Lima. */
+function banners(e) {
+  const hoyLima = hoy().map(n => String(n).padStart(2, '0')).join('-');
+  e.$$('.banner').forEach(b => { b.hidden = (b.dataset.desde ?? '') > hoyLima || (b.dataset.hasta ?? '9999') < hoyLima; });
+}
+
+export default function inicio(e) { banners(e); hero(e); historia(e); muro(e); otros(e); fuegoYDulce(e); }

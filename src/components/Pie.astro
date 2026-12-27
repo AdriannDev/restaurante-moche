@@ -26,7 +26,7 @@ const m = locales[0];
         <li><a href="/locales/#reserva">Reservar una mesa</a></li>
         <li><button type="button" data-wa="Hola, quisiera hacer un pedido a domicilio.">Pedir por WhatsApp</button></li>
         <li><a href={marcar(m.tel)}>{m.tel}</a></li>
-        <li><a href={marcar(m.fijo)}>{m.fijo}</a></li>
+        {m.fijo && <li><a href={marcar(m.fijo)}>{m.fijo}</a></li>}
       </ul>
     </div>
     <div>

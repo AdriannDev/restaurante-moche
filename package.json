@@ -4,8 +4,11 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
-    "vista": "astro build && node vista-previa.mjs"
+    "traer": "node traer.mjs",
+    "build": "node traer.mjs && astro build",
+    "vista": "npm run build && node vista-previa.mjs",
+    "prueba": "node --test pruebas/*.test.mjs",
+    "panel": "npm --prefix panel run dev"
   },
   "dependencies": {
     "astro": "^7.5.3",
@@ -16,5 +19,8 @@
   },
   "engines": {
     "node": ">=22"
+  },
+  "devDependencies": {
+    "groq-js": "^2.0.4"
   }
 }

@@ -1,5 +1,5 @@
 import gsap from 'gsap';
-import { locales, hora, marcar } from '../data/locales.js';
+import { locales, hora, marcar, fecha } from '../data/locales.js';
 import { foco } from '../data/carta.js';
 
 export const quieto = matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -49,7 +49,11 @@ export const esLunes = () => enLima({ weekday: 'short' }) === 'Mon';
 export const ahora = () => +enLima({ hour: 'numeric', hourCycle: 'h23' }) + new Date().getUTCMinutes() / 60;
 export const hoy = () => new Date().toLocaleDateString('en-CA', { timeZone: 'America/Lima' }).split('-').map(Number);
 
+/** Días que faltan para que abra un local nuevo; 0 si ya abrió. */
+export const faltan = l => (l.abre ? Math.max(0, (Date.parse(l.abre) - Date.UTC(hoy()[0], hoy()[1] - 1, hoy()[2])) / 864e5) : 0);
+
 export function estado(l) {
+  if (faltan(l)) return [false, `Abre el ${fecha(l.abre)}`];
   if (!l.de) return [false, 'Horario por confirmar'];
   const h = ahora();
   if (h >= l.de && h < l.a) return [true, `Abierto hasta las ${hora(l.a)}`];

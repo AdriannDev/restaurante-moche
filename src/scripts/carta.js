@@ -10,7 +10,7 @@ export default function carta(e) {
 
   // ---------- Foto fija: cambia con el plato que se está leyendo
   let act = null, visto;
-  marco.dataset.va = 'pato';
+  marco.dataset.va = marco.querySelector('.capa').dataset.i;
   function muestra(f) {
     if (!f || f === act) return;
     const antes = act, p = datos.get(f), sube = !antes || filas.indexOf(f) > filas.indexOf(antes);
