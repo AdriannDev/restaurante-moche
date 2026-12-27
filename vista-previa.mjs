@@ -40,6 +40,6 @@ ${RUTAS.map(r => `<template data-pagina-de="${r}">${principal[r]}</template>`).j
 })();</script>
 <script type="module">${js}</script>
 </body></html>`;
-const destino = process.argv[2] ?? 'moche-v3.html';
+const destino = process.argv[2] ?? 'moche.html';
 fs.writeFileSync(destino, salida);
 console.log(destino, (salida.length / 1024 / 1024).toFixed(1) + ' MB', Object.keys(fotos).length, 'imágenes');

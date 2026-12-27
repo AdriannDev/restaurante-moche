@@ -6,7 +6,7 @@ Sitio estático en Astro con GSAP y Lenis. Necesita Node 22 o superior.
 npm install
 npm run dev      # verla mientras se cambia
 npm run build    # sitio listo para subir, en dist/
-npm run vista    # lo mismo y además moche-v3.html, un solo archivo que se abre con doble clic
+npm run vista    # lo mismo y además moche.html, un solo archivo que se abre con doble clic
 ```
 
 | Para cambiar | Archivo |

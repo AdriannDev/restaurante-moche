@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Foto from '../components/Foto.astro';
 import Icono from '../components/Icono.astro';
-import { locales, horario, marcar, comoLlegar, mapa, hora } from '../data/locales.js';
+import { locales, distrito, corto, horario, marcar, comoLlegar, mapa, hora } from '../data/locales.js';
 
 const datos = {
   '@context': 'https://schema.org',
@@ -13,7 +13,7 @@ const datos = {
     servesCuisine: ['Peruana', 'Trujillana', 'Criolla'],
     image: new URL('/compartir.jpg', Astro.site).href,
     telephone: marcar(l.tel).slice(4),
-    address: { '@type': 'PostalAddress', streetAddress: l.dir, addressLocality: l.n, addressRegion: 'Lima', addressCountry: 'PE' },
+    address: { '@type': 'PostalAddress', streetAddress: l.dir, addressLocality: distrito(l), addressRegion: 'Lima', addressCountry: 'PE' },
     hasMenu: new URL('/carta/', Astro.site).href,
     acceptsReservations: true,
     ...(l.de && { openingHoursSpecification: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: hora(l.de).padStart(5, '0'), closes: hora(l.a) } }),
@@ -30,10 +30,10 @@ const datos = {
       <h1>Locales</h1>
       {locales.map((l, k) => (
         <details class="sede" name="sede" id={l.id} open={!k}>
-          <summary><h2>{l.n}</h2><span class="estado" data-estado={k}>{horario(l)}</span></summary>
+          <summary><h2>{l.n}{l.d && <> <small>{l.d}</small></>}</h2><span class="estado" data-estado={k}>{horario(l)}</span></summary>
           <div class="sede-cuerpo">
             <div class="sede-datos">
-              <p>{l.dir}, {l.n}</p>
+              <p>{l.dir}, {distrito(l)}</p>
               <p>{horario(l)}</p>
               <p class="tels"><a href={marcar(l.tel)}>{l.tel}</a>{l.fijo && <a href={marcar(l.fijo)}>{l.fijo}</a>}</p>
               <div class="sede-bt">
@@ -55,7 +55,7 @@ const datos = {
 
   <section class="reserva" id="reserva">
     <div class="pedido">
-      <h2>Quiero una mesa</h2> para <select id="rp" aria-label="Personas"></select> en <select id="rl" aria-label="Local">{locales.map((l, k) => <option value={k}>{l.n}</option>)}</select> <select id="rd" aria-label="Día"></select> <select id="rh" aria-label="Hora"></select>
+      <h2>Quiero una mesa</h2> para <select id="rp" aria-label="Personas"></select> en <select id="rl" aria-label="Local">{locales.map((l, k) => <option value={k}>{corto(l)}</option>)}</select> <select id="rd" aria-label="Día"></select> <select id="rh" aria-label="Hora"></select>
       <span class="medida" aria-hidden="true"></span>
     </div>
     <div class="reserva-pie">

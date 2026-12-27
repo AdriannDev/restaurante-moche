@@ -43,7 +43,7 @@ export default function locales(e, { lenis, bajar }) {
     rb.target = s.wa ? '_blank' : '_self';
     rn.textContent = s.wa ? `Se abre WhatsApp con este mensaje para ${s.n}. Tú decides si lo envías.` : `En ${s.n} se reserva por teléfono.`;
     const h = +rh.value, rato = h < 12 ? 'de la mañana' : h < 13 ? 'del mediodía' : 'de la tarde';
-    const txt = `Hola, quiero reservar una mesa para ${rp.selectedOptions[0].text} en Moche ${s.n}, el ${dias[rd.value].largo}, ${rh.selectedOptions[0].text} ${rato}.`;
+    const txt = `Hola, quiero reservar una mesa para ${rp.selectedOptions[0].text} en Moche ${s.n}${s.d ? ` (${s.d})` : ''}, el ${dias[rd.value].largo}, ${rh.selectedOptions[0].text} ${rato}.`;
     rm.textContent = txt; rm.parentElement.hidden = !s.wa;
     rb.href = s.wa ? `https://wa.me/${s.wa}?text=${encodeURIComponent(txt)}` : marcar(s.tel);
     ajusta();

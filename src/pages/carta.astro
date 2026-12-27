@@ -34,7 +34,7 @@ const datos = {
 
     <div class="mesa-lista">
       <h1>La carta</h1>
-      <p class="nota">Precios en soles. Pueden variar un poco según el local.</p>
+      <p class="nota">Precios en soles. Cambian según el local: confírmalos al reservar.</p>
       <nav class="secciones" aria-label="Secciones de la carta" data-lenis-prevent-touch>
         {secciones.map((s, k) => <a href={`#${s.id}`} aria-current={k ? undefined : 'true'}>{s.corto ?? s.n}</a>)}
       </nav>

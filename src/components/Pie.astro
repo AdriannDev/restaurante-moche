@@ -14,7 +14,7 @@ const m = locales[0];
         {locales.map(l => (
           <li>
             <a href={`/locales/#${l.id}`}>{l.n}</a>
-            <span>{l.dir}<br />{horario(l)}</span>
+            <span>{l.dir}<br />{l.d && <>{l.d}<br /></>}{horario(l)}</span>
           </li>
         ))}
       </ul>

@@ -2,7 +2,7 @@ node_modules/
 dist/
 .astro/
 # Vista previa de un solo archivo: se genera con «npm run vista»
-moche-*.html
+/moche.html
 # Capturas originales del Instagram del restaurante: no se suben
 fuentes/
 .DS_Store

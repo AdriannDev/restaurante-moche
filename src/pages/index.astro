@@ -115,7 +115,7 @@ const datos = {
       <p>Elige tu local, mira cómo llegar y reserva por WhatsApp.</p>
       <ul>
         {locales.map((l, k) => (
-          <li><a href={`/locales/#${l.id}`}><b>{l.n}</b><span class="estado" data-estado={k}>{horario(l)}</span></a></li>
+          <li><a href={`/locales/#${l.id}`}><b>{l.n}{l.d && <> <small>{l.d}</small></>}</b><span class="estado" data-estado={k}>{horario(l)}</span></a></li>
         ))}
       </ul>
       <a class="bt grande" href="/locales/#reserva">Reservar mesa</a>
