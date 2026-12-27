@@ -80,7 +80,7 @@ export function iniciaRuta(f) {
   ponFotos(document); marca(); seguir(ini.h, history.state?.y ?? null);
   document.addEventListener('click', e => {
     const a = e.target.closest('a[href]');
-    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === '_blank') return;
+    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === '_blank' || a.hasAttribute('download')) return;
     const { p, h } = lee(a.getAttribute('href'));
     if (!p || !PAG.includes(p) || /^(tel|mailto|https?):/.test(a.getAttribute('href'))) return;
     e.preventDefault();

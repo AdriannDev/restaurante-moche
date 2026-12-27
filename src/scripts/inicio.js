@@ -124,7 +124,12 @@ function fuegoYDulce(e) {
   if (quieto) return;
   const S = e.$('.fuego');
   gsap.fromTo(e.$('.f'), { clipPath: 'inset(24% 22% 24% 22%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none', scrollTrigger: { trigger: S, start: 'top 70%', end: 'top top', scrub: true } });
-  gsap.from(e.$('.lomo'), { yPercent: -101, ease: 'none', scrollTrigger: { trigger: S, start: 'top 10%', end: 'top -45%', scrub: .4 } });
+  // en computadora el plato sube al costado del fuego y ya está entero cuando la sección se queda quieta;
+  // en celular van uno sobre otro: primero se ve al cocinero, y luego sube el plato y empuja el fuego hacia arriba
+  const chico = matchMedia('(max-width: 760px)').matches, sube = { trigger: S, start: chico ? 'top -8%' : 'top 55%', end: chico ? 'top -38%' : 'top top', scrub: true };
+  gsap.fromTo(e.$('.lomo'), { clipPath: 'inset(100% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none', scrollTrigger: sube });
+  if (chico) gsap.fromTo(e.$('.f'), { yPercent: 0 }, { yPercent: -34, ease: 'none', scrollTrigger: { ...sube } });
+  gsap.fromTo(e.$('.lomo img'), { scale: 1.15 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: S, start: 'top 55%', end: 'bottom bottom', scrub: true } });
   gsap.fromTo(e.$('.f img'), { scale: 1.35 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: S, start: 'top 70%', end: 'bottom bottom', scrub: true } });
   e.$$('[data-y]').forEach(f => gsap.fromTo(f, { y: +f.dataset.y }, { y: -f.dataset.y, ease: 'none', scrollTrigger: { trigger: f, start: 'top bottom', end: 'bottom top', scrub: true } }));
   // chispas

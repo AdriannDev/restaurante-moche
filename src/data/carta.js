@@ -4,6 +4,7 @@
 import contenido from './contenido.json';
 
 export const { secciones, foco } = contenido;
+export const nota = contenido.general.notaCarta;
 export const carta = secciones.flatMap(s => s.platos.map(p => ({ ...p, c: s.n, s: s.id })));
 export const plato = id => carta.find(p => p.id === id);
 /** Mensaje de WhatsApp para un plato: pedirlo o, si no tiene precio, preguntar por él. */

@@ -83,7 +83,8 @@
    },
    "plato": {
     "i": "lomo",
-    "alt": "Lomo saltado"
+    "alt": "Lomo saltado: un trozo de lomo en el tenedor, sobre la cebolla, el ají y las papas",
+    "pos": "54% 34%"
    }
   },
   "postre": {
@@ -1270,7 +1271,7 @@
   "timbal": "50% 45%",
   "sangrecita": "50% 55%",
   "filete": "40% 60%",
-  "fuego": "50% 60%",
+  "fuego": "66% 60%",
   "chef": "50% 45%"
  }
 }
