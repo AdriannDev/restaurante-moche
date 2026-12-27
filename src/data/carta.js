@@ -11,4 +11,5 @@ export const mensajeDe = p => (p.p ? `Hola, quisiera pedir ${p.n}.` : `Hola, ¿h
 
 // Platos de la portada, del muro del inicio y los que se nombran al final del muro.
 export const { portada, muro, otros } = contenido.inicio;
-export const grupo = s => ({ entradas: 'Entradas', ceviches: 'Entradas', sopas: 'Sopas', postres: 'Postres y bar', bar: 'Postres y bar' })[s] ?? 'Fondos';
+/** Filtro del inicio al que pertenece una sección. */
+export const grupo = id => secciones.find(s => s.id === id).grupo ?? 'Fondos';

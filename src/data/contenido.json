@@ -212,6 +212,7 @@
   {
    "id": "entradas",
    "n": "Entradas",
+   "grupo": "Entradas",
    "platos": [
     {
      "id": "causa-limena",
@@ -350,6 +351,7 @@
    "id": "ceviches",
    "n": "Ceviches y tiraditos",
    "corto": "Ceviches",
+   "grupo": "Entradas",
    "platos": [
     {
      "id": "ceviche-de-pescado",
@@ -527,6 +529,7 @@
   {
    "id": "sopas",
    "n": "Sopas",
+   "grupo": "Sopas",
    "platos": [
     {
      "id": "shambar",
@@ -611,6 +614,7 @@
    "id": "casa",
    "n": "Segundos de la casa",
    "corto": "De la casa",
+   "grupo": "Fondos",
    "platos": [
     {
      "id": "arroz-con-pato",
@@ -726,6 +730,7 @@
    "id": "mar",
    "n": "Pescados y mariscos",
    "corto": "Del mar",
+   "grupo": "Fondos",
    "platos": [
     {
      "id": "pulpo-a-la-parrilla",
@@ -924,6 +929,7 @@
    "id": "carnes",
    "n": "Carnes, pollo y pastas",
    "corto": "Carnes",
+   "grupo": "Fondos",
    "platos": [
     {
      "id": "lomo-saltado",
@@ -1025,6 +1031,7 @@
   {
    "id": "postres",
    "n": "Postres",
+   "grupo": "Postres y bar",
    "platos": [
     {
      "id": "crema-volteada",
@@ -1080,6 +1087,7 @@
    "n": "Bar y bebidas",
    "corto": "Bar",
    "nota": "Tomar bebidas alcohólicas en exceso es dañino.",
+   "grupo": "Postres y bar",
    "platos": [
     {
      "id": "algarrobina",

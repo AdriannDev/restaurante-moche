@@ -10,7 +10,7 @@ import { empresa } from '../data/buscadores.js';
 
 const tiras = portada.map(plato);
 const platos = muro.map(plato);
-const cats = ['Todo', 'Entradas', 'Sopas', 'Fondos', 'Postres y bar'];
+const cats = ['Todo', ...['Entradas', 'Sopas', 'Fondos', 'Postres y bar'].filter(c => platos.some(p => grupo(p.s) === c))];
 const otros = nombrados.map(plato);
 const resto = carta.filter(p => p.s !== 'bar' && !muro.includes(p.id) && !nombrados.includes(p.id)).length;
 
@@ -56,10 +56,12 @@ const datos = { '@graph': empresa };
       <figure><Foto {...historia.foto} sizes="(max-width:760px) 100vw, 38vw" /></figure>
       <div>
         <p class="relato">{historia.relato}</p>
-        <blockquote>
-          <p>«{historia.cita}»</p>
-          <footer>{historia.autor}</footer>
-        </blockquote>
+        {historia.cita && (
+          <blockquote>
+            <p>«{historia.cita}»</p>
+            {historia.autor && <footer>{historia.autor}</footer>}
+          </blockquote>
+        )}
       </div>
     </div>
   </section>
