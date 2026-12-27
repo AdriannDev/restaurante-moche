@@ -10,6 +10,7 @@ const aqui = p => (pagina === p ? 'page' : undefined);
     <span class="oro">Moche</span>
   </a>
   <nav aria-label="Principal">
+    <a href="/" data-ruta="inicio" aria-current={aqui('inicio')}>Inicio</a>
     <a href="/carta/" data-ruta="carta" aria-current={aqui('carta')}>Carta</a>
     <a href="/locales/" data-ruta="locales" aria-current={aqui('locales')}>Locales</a>
   </nav>
