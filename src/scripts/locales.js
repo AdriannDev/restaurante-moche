@@ -1,5 +1,5 @@
 import gsap from 'gsap';
-import { quieto, ahora, hoy } from './comun.js';
+import { quieto, ahora, hoy, faltan } from './comun.js';
 import { locales as L, hora, marcar } from '../data/locales.js';
 
 export default function locales(e, { lenis, bajar }) {
@@ -32,9 +32,12 @@ export default function locales(e, { lenis, bajar }) {
     return { largo, corto: (k === 0 ? 'hoy, ' : k === 1 ? 'mañana, ' : 'el ') + corto };
   });
   rd.innerHTML = dias.map((d, k) => op(k, d.corto)).join('');
-  if (h0 > 16.4) { rd.options[0].disabled = true; rd.value = 1; }
   function arma() {
     const s = L[rl.value], antes = rh.value, horas = [];
+    // sin mesas para hoy si ya es tarde, ni antes de que un local nuevo abra
+    const desde = Math.min(Math.max(faltan(s), h0 > 16.4 ? 1 : 0), dias.length - 1);
+    [...rd.options].forEach((o, k) => { o.disabled = k < desde; });
+    if (+rd.value < desde) rd.value = desde;
     for (let h = s.de ?? 12; h <= (s.a ?? 18) - 1; h += .5) if (rd.value !== '0' || h > h0 + .5) horas.push(h);
     rh.innerHTML = horas.map(h => op(h, 'a las ' + hora(h > 12.5 ? h - 12 : h)).replace('a las 1:', 'a la 1:')).join('');
     if (horas.includes(+antes)) rh.value = antes; else if (horas.includes(13)) rh.value = 13;

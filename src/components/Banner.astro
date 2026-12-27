@@ -1,0 +1,16 @@
+---
+// Banner del inicio. Se maneja desde el panel; con fechas, aparece y se va solo (ver src/scripts/inicio.js).
+import Foto from './Foto.astro';
+import contenido from '../data/contenido.json';
+const { banners } = contenido;
+---
+{banners.map(b => (
+  <section class:list={['banner', { sola: !b.foto }]} data-desde={b.desde} data-hasta={b.hasta} hidden={Boolean(b.desde || b.hasta)}>
+    {b.foto && <Foto {...b.foto} sizes="(max-width:760px) 100vw, 50vw" />}
+    <div>
+      <h2>{b.titulo}</h2>
+      {b.texto && <p>{b.texto}</p>}
+      {b.boton && <a class="bt claro grande" href={b.enlace} target={b.enlace.startsWith('http') ? '_blank' : undefined} rel={b.enlace.startsWith('http') ? 'noopener' : undefined}>{b.boton}</a>}
+    </div>
+  </section>
+))}

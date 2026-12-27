@@ -1,10 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import Foto from '../components/Foto.astro';
-import { secciones, carta, mensajeDe } from '../data/carta.js';
+import { secciones, portada, plato, mensajeDe } from '../data/carta.js';
+import contenido from '../data/contenido.json';
 import { url, migas } from '../data/buscadores.js';
 
-const deId = (s, n) => carta.find(p => p.s === s.id && p.n === n).id;
+const primero = plato(portada[0]);
 const oferta = (price, name) => ({ '@type': 'Offer', name, price, priceCurrency: 'PEN' });
 const menu = {
   '@type': 'Menu',
@@ -32,13 +33,13 @@ const datos = { '@graph': [menu, migas('Carta y precios', '/carta/')] };
 
   <div class="mesa">
     <div class="mesa-foto" aria-hidden="true">
-      <Foto i="pato" pronto fetchpriority="high" sizes="(max-width:900px) 100vw, 50vw" class="capa" data-i="pato" />
-      <p class="leyenda">Arroz con pato</p>
+      <Foto i={primero.i} pronto fetchpriority="high" sizes="(max-width:900px) 100vw, 50vw" class="capa" data-i={primero.i} />
+      <p class="leyenda">{primero.n}</p>
     </div>
 
     <div class="mesa-lista">
       <h1>La carta</h1>
-      <p class="nota">Precios en soles. Cambian según el local: confírmalos al reservar.</p>
+      <p class="nota">{contenido.general.notaCarta}</p>
       <nav class="secciones" aria-label="Secciones de la carta" data-lenis-prevent-touch>
         {secciones.map((s, k) => <a href={`#${s.id}`} aria-current={k ? undefined : 'true'}>{s.corto ?? s.n}</a>)}
       </nav>
@@ -48,7 +49,7 @@ const datos = { '@graph': [menu, migas('Carta y precios', '/carta/')] };
           <h2>{s.n}</h2>
           <ul>
             {s.platos.map(p => (
-              <li class:list={['it', { con: p.i }]} id={deId(s, p.n)} data-i={p.i}>
+              <li class:list={['it', { con: p.i }]} id={p.id} data-i={p.i}>
                 <h3>{p.i ? <button type="button">{p.n}</button> : p.n}</h3>
                 {!Array.isArray(p.p) && <i class="puntos" aria-hidden="true"></i>}
                 {p.p > 0 && <data class="precio" value={p.p}>S/ {p.p}</data>}

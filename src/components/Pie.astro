@@ -1,12 +1,13 @@
 ---
 import Icono from './Icono.astro';
 import { locales, horario, marcar, redes } from '../data/locales.js';
+import contenido from '../data/contenido.json';
 import { publicada } from '../data/sitio.js';
 const m = locales[0];
 ---
 <footer class="pie">
   <img class="sello" src="/logo-380.webp" width="220" height="220" alt="" loading="lazy" />
-  <p class="lema">Cocina trujillana en Lima desde 2004</p>
+  <p class="lema">{contenido.general.lema}</p>
 
   <div class="pie-cols">
     <div class="pie-locales">
@@ -26,7 +27,7 @@ const m = locales[0];
         <li><a href="/locales/#reserva">Reservar una mesa</a></li>
         <li><button type="button" data-wa="Hola, quisiera hacer un pedido a domicilio.">Pedir por WhatsApp</button></li>
         <li><a href={marcar(m.tel)}>{m.tel}</a></li>
-        <li><a href={marcar(m.fijo)}>{m.fijo}</a></li>
+        {m.fijo && <li><a href={marcar(m.fijo)}>{m.fijo}</a></li>}
       </ul>
     </div>
     <div>
