@@ -36,6 +36,8 @@ ${RUTAS.map(r => `<template data-pagina-de="${r}">${principal[r]}</template>`).j
   const F = ${JSON.stringify(fotos)}, fotos = {};
   for (const u in F) { const b = atob(F[u]), a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); fotos[u] = URL.createObjectURL(new Blob([a], { type: 'image/webp' })); }
   const paginas = {}; document.querySelectorAll('template[data-pagina-de]').forEach(t => { paginas[t.dataset.paginaDe] = t; });
+  const pdf = URL.createObjectURL(new Blob([Uint8Array.from(atob('${b64('/carta-moche.pdf')}'), c => c.charCodeAt(0))], { type: 'application/pdf' }));
+  for (const d of [document, ...Object.values(paginas).map(t => t.content)]) d.querySelectorAll('a[download]').forEach(a => { a.href = pdf; });
   window.VISTA = { fotos, paginas, titulos: ${JSON.stringify(titulos)} };
 })();</script>
 <script type="module">${js}</script>

@@ -1,7 +1,7 @@
 ---
 import Icono from './Icono.astro';
 import { locales, horario, marcar, redes } from '../data/locales.js';
-import { publicada } from '../data/sitio.js';
+import { publicada, aviso } from '../data/sitio.js';
 const m = locales[0];
 ---
 <footer class="pie">
@@ -33,6 +33,7 @@ const m = locales[0];
       <h2>Conócenos</h2>
       <ul class="sueltos">
         <li><a href="/carta/">La carta y precios</a></li>
+        <li><a href="/carta-moche.pdf" download="Carta de Moche.pdf">La carta en PDF</a></li>
         <li><a href="/#historia">Nuestra historia</a></li>
         <li><a href="/locales/">Todos los locales</a></li>
       </ul>
@@ -48,5 +49,5 @@ const m = locales[0];
   </div>
 
   <p class="gigante" aria-hidden="true"><span class="oro">M</span><img src="/logo-560.webp" srcset="/logo-160.webp 160w, /logo-380.webp 380w, /logo-560.webp 560w" sizes="15vw" width="560" height="560" alt="" loading="lazy" /><span class="oro">che</span></p>
-  {!publicada && <p class="aviso">Prototipo no oficial, pendiente de aprobación del restaurante. Fotos del Instagram @restaurantemoche.</p>}
+  {!publicada && <p class="aviso">{aviso}</p>}
 </footer>

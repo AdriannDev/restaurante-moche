@@ -7,6 +7,7 @@
 // i: foto en public/img. d: descripción escrita para la web. g: va en grande en el inicio.
 const pescado = (cojinova, corvina) => [['De cojinova', cojinova], ['De corvina', corvina]];
 
+export const nota = 'Precios en soles. Cambian según el local: confírmalos al reservar.';
 export const secciones = [
   {
     id: 'entradas', n: 'Entradas', platos: [
