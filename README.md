@@ -51,7 +51,14 @@ Lo que se guarda como borrador no sale en la web: hay que presionar «Publicar»
 
 Mientras no haya Project ID, la web usa el contenido guardado en `src/data/contenido.json`.
 
-Cuando la web tenga hosting, crea en Sanity un webhook que avise al hosting con cada publicación. Así los cambios se verán solos, apenas termine de construirse la web.
+## Versión de prueba en Vercel
+
+La web se publica desde la rama `main` con la configuración de `vercel.json`. Cualquiera con el enlace puede verla, pero les pide a los buscadores que no la muestren.
+
+Para que los cambios del panel salgan solos:
+
+1. En Vercel, Settings → Git → Deploy Hooks, crear uno para la rama `main`. Su dirección funciona como una clave: no se guarda en este repositorio.
+2. En [sanity.io/manage](https://www.sanity.io/manage), API → Webhooks, crear uno con esa dirección, dataset `production`, método POST, y que avise al crear, actualizar y borrar, sin borradores.
 
 ### Lo que se cambia en el código
 
@@ -67,8 +74,8 @@ Cuando la web tenga hosting, crea en Sanity un webhook que avise al hosting con 
 
 1. Tener el permiso del restaurante y sus fotos originales. Las de `public/img` son capturas de su Instagram.
 2. Confirmar con ellos precios, horarios, teléfonos e historia. Los precios de los platos son de San Isidro; los de postres y bebidas, de San Borja y Miraflores. San Juan de Lurigancho cobra menos. Nueve platos sin precio dicen «Consultar».
-3. Poner el dominio definitivo en `site`, dentro de `astro.config.mjs`.
-4. Cambiar `publicada` a `true` en `src/data/sitio.js`. Con eso Google puede mostrarla y se quita el aviso del pie y del PDF.
+3. Conectar el dominio definitivo en Vercel. Con otro hosting, ponerlo en `site`, dentro de `astro.config.mjs`.
+4. Cambiar `publicada` a `true` en `src/data/sitio.js`. Con eso se quita el aviso del pie y del PDF. Quitar también `X-Robots-Tag` de `vercel.json`: sin los dos cambios Google no la muestra.
 5. Correr `npm run build` y subir la carpeta `dist/`.
 6. Registrar la web en Google Search Console, enviarle `sitemap.xml` y poner el enlace en la ficha de Google Maps de cada local.
 
