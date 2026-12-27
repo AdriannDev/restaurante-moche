@@ -56,7 +56,7 @@ function historia(e) {
   e.$$('.frase img').forEach(i => gsap.fromTo(i, { clipPath: 'inset(0% 100% 0% 0% round 99px)' }, { clipPath: 'inset(0% 0% 0% 0% round 99px)', ease: 'power2.out', scrollTrigger: { trigger: i, start: 'top 96%', end: 'top 62%', scrub: .5 } }));
   const r = e.$('.relato');
   r.innerHTML = r.textContent.trim().split(/\s+/).map(w => `<span>${w}</span>`).join(' ');
-  gsap.fromTo(r.children, { opacity: .16 }, { opacity: 1, stagger: .5, ease: 'none', scrollTrigger: { trigger: r, start: 'top 82%', end: 'bottom 58%', scrub: .4 } });
+  gsap.fromTo(r.children, { opacity: .46 }, { opacity: 1, stagger: .5, ease: 'none', scrollTrigger: { trigger: r, start: 'top 82%', end: 'bottom 58%', scrub: .4 } });
   gsap.fromTo(e.$('.origen figure'), { clipPath: 'inset(18% 12% 18% 12%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none', scrollTrigger: { trigger: e.$('.origen figure'), start: 'top 92%', end: 'top 30%', scrub: true } });
   gsap.fromTo(e.$('.origen img'), { scale: 1.25 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: e.$('.origen figure'), start: 'top 92%', end: 'bottom 60%', scrub: true } });
 }

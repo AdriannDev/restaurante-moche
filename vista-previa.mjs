@@ -20,7 +20,7 @@ const js = fs.readdirSync('dist/_astro').filter(f => f.endsWith('.js')).map(f =>
 
 const todo = Object.values(principal).join('') + adapta(html['/']);
 const usadas = new Set([...todo.matchAll(/data-src="([^"]+)"/g)].map(m => m[1]));
-for (const f of fs.readdirSync('dist/img')) if (!f.includes('-560')) usadas.add('/img/' + f);
+for (const f of fs.readdirSync('dist/img')) if (!/-\d+\.webp$/.test(f)) usadas.add('/img/' + f);
 const fotos = Object.fromEntries([...usadas].map(u => [u, b64(u)]));
 
 const base = html['/'];

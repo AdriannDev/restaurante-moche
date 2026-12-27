@@ -2,30 +2,17 @@
 import Base from '../layouts/Base.astro';
 import Foto from '../components/Foto.astro';
 import Icono from '../components/Icono.astro';
-import { locales, distrito, corto, horario, marcar, comoLlegar, mapa, hora } from '../data/locales.js';
+import { locales, distrito, corto, horario, marcar, comoLlegar, mapa } from '../data/locales.js';
+import { restaurantes, migas } from '../data/buscadores.js';
 
-const datos = {
-  '@context': 'https://schema.org',
-  '@graph': locales.map(l => ({
-    '@type': 'Restaurant',
-    '@id': new URL(`/locales/#${l.id}`, Astro.site).href,
-    name: `Restaurante Moche ${l.n}`,
-    servesCuisine: ['Peruana', 'Trujillana', 'Criolla'],
-    image: new URL('/compartir.jpg', Astro.site).href,
-    telephone: marcar(l.tel).slice(4),
-    address: { '@type': 'PostalAddress', streetAddress: l.dir, addressLocality: distrito(l), addressRegion: 'Lima', addressCountry: 'PE' },
-    hasMenu: new URL('/carta/', Astro.site).href,
-    acceptsReservations: true,
-    ...(l.de && { openingHoursSpecification: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: hora(l.de).padStart(5, '0'), closes: hora(l.a) } }),
-  })),
-};
+const datos = { '@graph': [...restaurantes, migas('Locales y reservas', '/locales/')] };
 ---
 <Base pagina="locales" datos={datos}
-  titulo="Locales y reservas | Restaurante Moche"
+  titulo="Moche en Miraflores, San Isidro, San Borja y SJL | Reservas"
   descripcion="Direcciones, horarios y teléfonos de Moche en Miraflores, San Isidro, San Borja y San Juan de Lurigancho. Reserva tu mesa por WhatsApp en un minuto.">
 
   <section class="sedes">
-    <Foto i="local" alt="El equipo de Moche en la entrada del local de Miraflores" pronto pos="50% 24%" sizes="(max-width:900px) 100vw, 42vw" />
+    <Foto i="local" alt="El equipo de Moche en la entrada del local de Miraflores" pronto fetchpriority="high" pos="50% 24%" sizes="(max-width:900px) 100vw, 42vw" />
     <div class="sedes-lista">
       <h1>Locales</h1>
       {locales.map((l, k) => (

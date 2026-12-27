@@ -2,7 +2,8 @@
 import Base from '../layouts/Base.astro';
 import Foto from '../components/Foto.astro';
 import { portada, muro, otros as nombrados, carta, plato, grupo } from '../data/carta.js';
-import { locales, horario, redes } from '../data/locales.js';
+import { locales, horario } from '../data/locales.js';
+import { empresa } from '../data/buscadores.js';
 
 const tiras = portada.map(plato);
 const platos = muro.map(plato);
@@ -10,15 +11,7 @@ const cats = ['Todo', 'Entradas', 'Sopas', 'Fondos', 'Postres y bar'];
 const otros = nombrados.map(plato);
 const resto = carta.filter(p => p.s !== 'bar' && !muro.includes(p.i) && !nombrados.includes(p.i)).length;
 
-const datos = {
-  '@context': 'https://schema.org',
-  '@type': 'Organization',
-  name: 'Restaurante Moche',
-  url: Astro.site.href,
-  logo: new URL('/logo-560.webp', Astro.site).href,
-  foundingDate: '2004',
-  sameAs: Object.values(redes),
-};
+const datos = { '@graph': empresa };
 ---
 <Base pagina="inicio" datos={datos}
   titulo="Restaurante Moche | Comida trujillana en Lima"
@@ -28,7 +21,7 @@ const datos = {
     <div class="tiras" role="group" aria-label="Platos destacados">
       {tiras.map((p, k) => (
         <button class:list={['tira', { on: !k }]} type="button" data-k={k} aria-label={p.n} aria-pressed={k ? 'false' : 'true'}>
-          <Foto i={p.i} pronto sizes="(max-width:760px) 100vw, 60vw" />
+          <Foto i={p.i} pronto fetchpriority={k ? 'low' : 'high'} sizes="(max-width:760px) max(100vw, 82vh), 60vw" />
           <span>{p.n}</span>
           <i></i>
         </button>

@@ -3,5 +3,7 @@ import medidas from '../data/fotos.json';
 import { foco } from '../data/carta.js';
 const { i, alt = '', sizes = '100vw', pronto = false, pos = foco[i], ...resto } = Astro.props;
 const [w, h] = medidas[i];
+// copias más chicas que deja fotos.py
+const chicas = [300, 560, 760].filter(a => a <= w * .9).map(a => `/img/${i}-${a}.webp ${a}w`);
 ---
-<img src={`/img/${i}.webp`} srcset={`/img/${i}-560.webp 560w, /img/${i}.webp ${w}w`} sizes={sizes} width={w} height={h} alt={alt} loading={pronto ? 'eager' : 'lazy'} decoding="async" style={pos ? `object-position:${pos}` : undefined} {...resto} />
+<img src={`/img/${i}.webp`} srcset={[...chicas, `/img/${i}.webp ${w}w`].join(', ')} sizes={sizes} width={w} height={h} alt={alt} loading={pronto ? 'eager' : 'lazy'} decoding="async" style={pos ? `object-position:${pos}` : undefined} {...resto} />

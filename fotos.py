@@ -1,6 +1,6 @@
 """Prepara las fotos y el logo para la web.
 Uso: python3 fotos.py <carpeta con los originales>
-Deja cada foto en public/img en dos anchos y anota sus medidas en src/data/fotos.json.
+Deja cada foto en public/img, hasta 1080 de ancho, con copias más chicas para celular, y anota sus medidas en src/data/fotos.json.
 """
 import json, os, sys
 import cv2
@@ -9,6 +9,7 @@ from PIL import Image
 
 ORIGEN = sys.argv[1]
 IMG = 'public/img'
+ANCHOS = (300, 560, 760)  # los mismos que en src/components/Foto.astro
 os.makedirs(IMG, exist_ok=True)
 
 
@@ -22,7 +23,9 @@ def fotos():
         if im.width > 1080:
             im = im.resize((1080, round(im.height * 1080 / im.width)), Image.LANCZOS)
         im.save(f'{IMG}/{nombre}.webp', quality=82, method=6)
-        im.resize((560, round(im.height * 560 / im.width)), Image.LANCZOS).save(f'{IMG}/{nombre}-560.webp', quality=78, method=6)
+        for ancho in ANCHOS:
+            if ancho <= im.width * .9:
+                im.resize((ancho, round(im.height * ancho / im.width)), Image.LANCZOS).save(f'{IMG}/{nombre}-{ancho}.webp', quality=78, method=6)
         medidas[nombre] = [im.width, im.height]
     json.dump(medidas, open('src/data/fotos.json', 'w'), indent=1)
     return len(medidas)
@@ -50,7 +53,7 @@ def logo():
     lado = max(l.size)
     q = Image.new('RGBA', (lado, lado), (0, 0, 0, 0))
     q.paste(l, ((lado - l.width) // 2, (lado - l.height) // 2))
-    for t in (160, 560):
+    for t in (160, 380, 560):
         q.resize((t, t), Image.LANCZOS).save(f'public/logo-{t}.webp', quality=88, method=6)
     q.resize((64, 64), Image.LANCZOS).save('public/favicon.png')
     ap = Image.new('RGB', (180, 180), '#170e0a')

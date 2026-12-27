@@ -2,12 +2,14 @@
 import Base from '../layouts/Base.astro';
 import Foto from '../components/Foto.astro';
 import { secciones, carta, mensajeDe } from '../data/carta.js';
+import { url, migas } from '../data/buscadores.js';
 
 const deId = (s, n) => carta.find(p => p.s === s.id && p.n === n).id;
 const oferta = (price, name) => ({ '@type': 'Offer', name, price, priceCurrency: 'PEN' });
-const datos = {
-  '@context': 'https://schema.org',
+const menu = {
   '@type': 'Menu',
+  '@id': url('/carta/#carta'),
+  url: url('/carta/'),
   name: 'Carta de Restaurante Moche',
   inLanguage: 'es-PE',
   hasMenuSection: secciones.map(s => ({
@@ -17,18 +19,20 @@ const datos = {
       '@type': 'MenuItem',
       name: p.n,
       description: p.d,
+      image: p.i && url(`/img/${p.i}.webp`),
       offers: Array.isArray(p.p) ? p.p.map(([o, v]) => oferta(v, o)) : p.p && oferta(p.p),
     })),
   })),
 };
+const datos = { '@graph': [menu, migas('Carta y precios', '/carta/')] };
 ---
 <Base pagina="carta" datos={datos}
-  titulo="Carta y precios | Restaurante Moche"
+  titulo="Carta y precios: arroz con pato, cabrito y shámbar | Moche"
   descripcion="La carta completa de Moche con precios: ceviches, causas, shámbar, arroz con pato, cabrito, cuy, pescados, postres y bar. Comida trujillana en Lima.">
 
   <div class="mesa">
     <div class="mesa-foto" aria-hidden="true">
-      <Foto i="pato" pronto sizes="(max-width:900px) 100vw, 50vw" class="capa" data-i="pato" />
+      <Foto i="pato" pronto fetchpriority="high" sizes="(max-width:900px) 100vw, 50vw" class="capa" data-i="pato" />
       <p class="leyenda">Arroz con pato</p>
     </div>
 
