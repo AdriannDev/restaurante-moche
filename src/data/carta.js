@@ -155,7 +155,7 @@ export const foco = {
   corvina: '50% 42%', minuta: '50% 40%', ceviche: '50% 68%', cevichehd: '50% 50%', tiradito: '60% 50%', ronda: '50% 62%',
   lomo: '50% 60%', lomohuanca: '40% 50%', arrozmar: '55% 50%', cuyfrito: '50% 60%', cuyguisado: '50% 60%', coctel: '50% 40%',
   tropical: '50% 40%', cocteles: '42% 50%', crema: '50% 55%', pisco: '50% 50%', algarrobina: '50% 45%', huevera: '50% 55%',
-  chonchocli: '50% 55%', frito: '55% 45%', timbal: '50% 45%', sangrecita: '50% 55%', filete: '40% 60%', fuego: '50% 60%', chef: '50% 45%',
+  chonchocli: '50% 55%', frito: '55% 45%', timbal: '50% 45%', sangrecita: '50% 55%', filete: '40% 60%', fuego: '66% 60%', chef: '50% 45%',
 };
 
 export const portada = ['pato', 'pulpo', 'shambar', 'chupe', 'cabrito', 'causa'];
