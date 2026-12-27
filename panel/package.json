@@ -6,7 +6,7 @@
     "dev": "sanity dev",
     "build": "sanity build",
     "deploy": "sanity deploy",
-    "cargar": "node carga-inicial.mjs && sanity dataset import carga-inicial.ndjson"
+    "cargar": "node carga-inicial.mjs && sanity datasets import -d production --missing carga-inicial.ndjson"
   },
   "dependencies": {
     "@sanity/locale-es-es": "^1.2.42",

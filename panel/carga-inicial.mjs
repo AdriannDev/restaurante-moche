@@ -1,7 +1,6 @@
 // Arma carga-inicial.ndjson con lo que la web muestra hoy, para llenar Sanity la primera vez.
 // Uso: npm run cargar (necesita haber entrado antes con «npx sanity login»).
 import fs from 'node:fs';
-import { pathToFileURL } from 'node:url';
 
 const c = JSON.parse(fs.readFileSync(new URL('../src/data/contenido.json', import.meta.url)));
 const clave = (() => { let n = 0; return () => 'k' + (n++).toString(36); })();
@@ -13,7 +12,7 @@ function foto(i, { pos = c.foco[i], ...mas } = {}) {
   if (!i) return undefined;
   const [x, y] = (pos ?? '50% 50%').split(' ').map(n => parseFloat(n) / 100);
   return {
-    _type: 'image', _sanityAsset: 'image@' + pathToFileURL(new URL(`../public/img/${i}.webp`, import.meta.url).pathname).href,
+    _type: 'image', _sanityAsset: 'image@' + new URL(`../public/img/${i}.webp`, import.meta.url).href,
     hotspot: { _type: 'sanity.imageHotspot', x, y, width: .3, height: .3 }, crop: { _type: 'sanity.imageCrop', top: 0, bottom: 0, left: 0, right: 0 }, ...mas,
   };
 }
