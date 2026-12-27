@@ -75,7 +75,7 @@ Para que los cambios del panel salgan solos:
 1. Tener el permiso del restaurante y sus fotos originales. Las de `public/img` son capturas de su Instagram.
 2. Confirmar con ellos precios, horarios, teléfonos e historia. Los precios de los platos son de San Isidro; los de postres y bebidas, de San Borja y Miraflores. San Juan de Lurigancho cobra menos. Nueve platos sin precio dicen «Consultar».
 3. Conectar el dominio definitivo en Vercel. Con otro hosting, ponerlo en `site`, dentro de `astro.config.mjs`.
-4. Cambiar `publicada` a `true` en `src/data/sitio.js`. Con eso se quita el aviso del pie y del PDF. Quitar también `X-Robots-Tag` de `vercel.json`: sin los dos cambios Google no la muestra.
+4. Cambiar `publicada` a `true` en `src/data/sitio.js` y quitar `X-Robots-Tag` de `vercel.json`: sin los dos cambios Google no la muestra.
 5. Correr `npm run build` y subir la carpeta `dist/`.
 6. Registrar la web en Google Search Console, enviarle `sitemap.xml` y poner el enlace en la ficha de Google Maps de cada local.
 

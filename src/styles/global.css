@@ -326,7 +326,8 @@ main { outline: 0; }
 .wa-panel em { grid-area: 1 / 2 / span 2; font-style: normal; font-weight: 600; color: #14763a; }
 
 /* ---------- Pie de página ---------- */
-.pie { position: relative; padding: 0 var(--g) 28px; background: var(--noche); color: #fff; overflow-x: clip; }
+/* el espacio de abajo es para el botón de WhatsApp: sin él tapa el nombre gigante */
+.pie { position: relative; padding: 0 var(--g) calc(104px + var(--abajo)); background: var(--noche); color: #fff; overflow-x: clip; }
 .sello { width: clamp(150px, 14vw, 230px); margin: 0 auto; transform: translateY(-50%); }
 .lema { margin-top: calc(clamp(150px, 14vw, 230px) / -2 + 22px); font-size: clamp(27px, 2.7vw, 46px); text-align: center; text-wrap: balance; }
 .pie-cols { display: grid; grid-template-columns: 2.5fr 1.25fr 1.1fr .8fr; gap: 44px clamp(28px, 4vw, 80px); margin-top: clamp(46px, 5.4vw, 96px); }
@@ -344,7 +345,6 @@ main { outline: 0; }
 .gigante { display: flex; align-items: baseline; justify-content: center; margin-top: clamp(20px, 3vw, 60px); font: 400 clamp(110px, 27vw, 560px)/.86 var(--titular); letter-spacing: -.02em; white-space: nowrap; }
 .gigante img { width: .56em; height: .56em; margin: 0 .035em 0 .02em; transform: translateY(.045em); }
 .gigante .oro { padding: .08em 0 .1em; }
-.aviso { margin-top: 26px; padding-right: 100px; font-size: 15px; color: #d9cbc3; }
 
 /* ---------- Página que no existe ---------- */
 .perdida { display: grid; align-content: center; justify-items: start; gap: 22px; min-height: 86svh; padding: calc(var(--barra) + 40px) var(--g) 120px; }
@@ -449,11 +449,11 @@ main { outline: 0; }
   .wa { width: 72px; height: 72px; right: 8px; bottom: calc(8px + var(--abajo)); }
   .wa-circulo { width: 54px; height: 54px; }
   .wa-panel { bottom: calc(90px + var(--abajo)); max-height: calc(100dvh - 104px); }
+  .pie { padding-bottom: calc(86px + var(--abajo)); }
   .pie-cols { grid-template-columns: 1fr auto; }
   .pie-cols > :nth-child(2) { grid-column: 1 / -1; }
   .pie-locales ul { grid-template-columns: 1fr; gap: 16px; }
   .gigante { font-size: 27vw; }
-  .aviso { padding-right: 76px; }
 }
 @media (max-width: 350px) {
   .marca { gap: 7px; font-size: 25px; }

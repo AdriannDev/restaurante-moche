@@ -7,7 +7,7 @@ import contenido from '../data/contenido.json';
 import * as web from '../data/carta.js';
 import { locales as sedes, horario, fecha, marcar, comoLlegar, redes } from '../data/locales.js';
 import { iconos } from '../data/iconos.js';
-import { publicada, aviso, lema } from '../data/sitio.js';
+import { lema } from '../data/sitio.js';
 
 const W = 595.28, H = 841.89, M = 44, ANCHO = W - M * 2, HUECO = 4;
 const BARRA = 52, PIE = 52, AIRE = 14; // franja de arriba, nota de abajo y espacio entre platos
@@ -262,10 +262,10 @@ async function arma() {
   sec = doc.struct('Sect', { title: 'Locales y reservas' });
   todo.add(sec);
   // La lista termina siempre a la misma altura y la foto ocupa lo que queda arriba. Desde el séptimo local hace falta otra hoja.
-  for (const [k, tanda] of parejos(casas, suma(casas.map(c => c.alto)) / 516).entries()) {
+  for (const [k, tanda] of parejos(casas, suma(casas.map(c => c.alto)) / 540).entries()) {
     pagina(k ? 'Locales y reservas' : '');
     adorno(() => doc.rect(0, BARRA, W, H - BARRA).fill(NOCHE));
-    let y = k ? BARRA + 20 : 744 - suma(tanda.map(c => c.alto));
+    let y = k ? BARRA + 20 : 768 - suma(tanda.map(c => c.alto));
     if (!k) {
       doc.addNamedDestination('locales');
       doc.outline.addItem('Locales y reservas');
@@ -290,10 +290,9 @@ async function arma() {
   }
   const usuario = url => new URL(url).pathname.split('/')[1];
   [['instagram', '@', M], ['facebook', '', X2]].filter(([n]) => redes[n]).forEach(([n, a, x]) => {
-    icono(n, x, 762, 17, ORO);
-    enlace('media', 14.5, '#fff', a + usuario(redes[n]), x + 25, 775, redes[n]);
+    icono(n, x, 786, 17, ORO);
+    enlace('media', 14.5, '#fff', a + usuario(redes[n]), x + 25, 799, redes[n]);
   });
-  if (!publicada) marca(sec, 'P', () => parrafo('texto', 12, CLARO, aviso.split(/(?<=\.) /), M, H - 36, 16));
   doc.end();
   return fin;
 }
