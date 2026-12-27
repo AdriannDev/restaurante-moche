@@ -5,7 +5,7 @@ import PDFDocument from 'pdfkit';
 import sharp from 'sharp';
 import contenido from '../data/contenido.json';
 import * as web from '../data/carta.js';
-import { locales as sedes, horario, marcar, comoLlegar, redes } from '../data/locales.js';
+import { locales as sedes, horario, fecha, marcar, comoLlegar, redes } from '../data/locales.js';
 import { iconos } from '../data/iconos.js';
 import { publicada, aviso, lema } from '../data/sitio.js';
 
@@ -256,7 +256,7 @@ async function arma() {
   const X2 = M + 176, ancho2 = W - M - X2; // columna de la dirección, el horario y los teléfonos
   const casas = locales.map(l => {
     const n = renglones('titular', 27, l.n, 164), d = l.d ? renglones('texto', 13, l.d, 164) : [];
-    const dir = renglones('texto', 14.5, l.dir, ancho2), abre = renglones('texto', 14.5, horario(l), ancho2);
+    const dir = renglones('texto', 14.5, l.dir, ancho2), abre = renglones('texto', 14.5, l.abre ? `Abre el ${fecha(l.abre)}. ${horario(l)}` : horario(l), ancho2);
     return { l, n, d, dir, abre, alto: Math.max(40 + (dir.length + abre.length) * 18, 14 + n.length * 28 + d.length * 17) };
   });
   sec = doc.struct('Sect', { title: 'Locales y reservas' });
