@@ -1,0 +1,33 @@
+---
+import Icono from './Icono.astro';
+import { locales, marcar, redes } from '../data/locales.js';
+const { pagina } = Astro.props;
+const aqui = p => (pagina === p ? 'page' : undefined);
+---
+<header class="barra">
+  <a class="marca" href="/" aria-label="Moche, ir al inicio">
+    <img src="/logo-160.webp" width="54" height="54" alt="" />
+    <span class="oro">Moche</span>
+  </a>
+  <nav aria-label="Principal">
+    <a href="/carta/" data-ruta="carta" aria-current={aqui('carta')}>Carta</a>
+    <a href="/locales/" data-ruta="locales" aria-current={aqui('locales')}>Locales</a>
+  </nav>
+  <a class="bt" href="/locales/#reserva">Reservar</a>
+  <button class="abre-menu" type="button" aria-haspopup="dialog" aria-label="Abrir el menú"><i></i><i></i></button>
+</header>
+
+<dialog class="menu" id="menu" aria-label="Menú">
+  <button class="cierra-menu" type="button" aria-label="Cerrar el menú"><i></i><i></i></button>
+  <nav aria-label="Menú">
+    <a href="/">Inicio</a>
+    <a href="/carta/">Carta</a>
+    <a href="/locales/">Locales</a>
+    <a href="/locales/#reserva">Reservar</a>
+  </nav>
+  <div class="menu-pie">
+    <a href={marcar(locales[0].tel)}>{locales[0].tel}</a>
+    <a href={redes.instagram} target="_blank" rel="noopener" aria-label="Instagram"><Icono n="instagram" /></a>
+    <a href={redes.facebook} target="_blank" rel="noopener" aria-label="Facebook"><Icono n="facebook" /></a>
+  </div>
+</dialog>

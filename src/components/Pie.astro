@@ -1,0 +1,51 @@
+---
+import Icono from './Icono.astro';
+import { locales, horario, marcar, redes } from '../data/locales.js';
+const m = locales[0];
+---
+<footer class="pie">
+  <img class="sello" src="/logo-560.webp" width="220" height="220" alt="" loading="lazy" />
+  <p class="lema">Cocina trujillana en Lima desde 2004</p>
+
+  <div class="pie-cols">
+    <div class="pie-locales">
+      <h2>Locales</h2>
+      <ul>
+        {locales.map(l => (
+          <li>
+            <a href={`/locales/#${l.id}`}>{l.n}</a>
+            <span>{l.dir}<br />{horario(l)}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+    <div>
+      <h2>Reservas y delivery</h2>
+      <ul class="sueltos">
+        <li><a href="/locales/#reserva">Reservar una mesa</a></li>
+        <li><button type="button" data-wa="Hola, quisiera hacer un pedido a domicilio.">Pedir por WhatsApp</button></li>
+        <li><a href={marcar(m.tel)}>{m.tel}</a></li>
+        <li><a href={marcar(m.fijo)}>{m.fijo}</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Conócenos</h2>
+      <ul class="sueltos">
+        <li><a href="/carta/">La carta y precios</a></li>
+        <li><a href="/#historia">Nuestra historia</a></li>
+        <li><a href="/locales/">Todos los locales</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Síguenos</h2>
+      <ul class="redes">
+        <li><a href={redes.instagram} target="_blank" rel="noopener"><Icono n="instagram" t="22" /><span>Instagram</span></a></li>
+        <li><a href={redes.facebook} target="_blank" rel="noopener"><Icono n="facebook" t="22" /><span>Facebook</span></a></li>
+        <li><button type="button" data-wa=""><Icono n="whatsapp" t="22" /><span>WhatsApp</span></button></li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="gigante" aria-hidden="true"><span class="oro">M</span><img src="/logo-560.webp" width="560" height="560" alt="" loading="lazy" /><span class="oro">che</span></p>
+  <p class="aviso">Prototipo no oficial, pendiente de aprobación del restaurante. Fotos del Instagram @restaurantemoche.</p>
+</footer>

@@ -1,0 +1,7 @@
+---
+import medidas from '../data/fotos.json';
+import { foco } from '../data/carta.js';
+const { i, alt = '', sizes = '100vw', pronto = false, pos = foco[i], ...resto } = Astro.props;
+const [w, h] = medidas[i];
+---
+<img src={`/img/${i}.webp`} srcset={`/img/${i}-560.webp 560w, /img/${i}.webp ${w}w`} sizes={sizes} width={w} height={h} alt={alt} loading={pronto ? 'eager' : 'lazy'} decoding="async" style={pos ? `object-position:${pos}` : undefined} {...resto} />
