@@ -1,13 +1,12 @@
 ---
 import Icono from './Icono.astro';
 import { locales, horario, marcar, redes } from '../data/locales.js';
-import contenido from '../data/contenido.json';
-import { publicada, aviso } from '../data/sitio.js';
+import { publicada, aviso, lema } from '../data/sitio.js';
 const m = locales[0];
 ---
 <footer class="pie">
   <img class="sello" src="/logo-380.webp" width="220" height="220" alt="" loading="lazy" />
-  <p class="lema">{contenido.general.lema}</p>
+  <p class="lema">{lema}</p>
 
   <div class="pie-cols">
     <div class="pie-locales">

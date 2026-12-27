@@ -1,7 +1,7 @@
 import { defineField, defineType } from 'sanity';
 import { foto, obligatorio, orden, parrafo, texto } from './comun.js';
 
-const precio = r => r.positive().precision(2);
+const precio = r => r.positive().integer();
 
 export const plato = defineType({
   name: 'plato', title: 'Plato o bebida', type: 'document',

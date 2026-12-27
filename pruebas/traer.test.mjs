@@ -15,6 +15,7 @@ test('lo que se carga en Sanity vuelve igual a la web', async () => {
   assert.deepEqual(llano(c), llano(guardado));
   const foco = Object.fromEntries(Object.entries(c.foco).map(([k, v]) => [k.replace(/-f[0-9a-f]{7}$/, ''), v]));
   for (const [k, v] of Object.entries(foco)) assert.equal(v, guardado.foco[k] ?? '50% 50%', k);
+  assert.equal(foco.fuego, '66% 60%');
   assert.equal(c.general.fotoLocales.pos, '50% 24%');
   assert.equal(c.inicio.locales.foto.pos, '50% 30%');
 });

@@ -80,6 +80,8 @@ export function arma(d, hoy = new Date().toLocaleDateString('en-CA', { timeZone:
     })),
     secciones, foco,
   };
+  const { i, pos } = contenido.inicio.fuego.foto;
+  if (pos) foco[i] ??= pos; // el PDF de la carta también la usa
   return { contenido: limpia(contenido), fotos };
 }
 
