@@ -14,7 +14,7 @@ export function documentos() {
     const { _sanityAsset: a, ...o } = Object.fromEntries(Object.entries(v).map(([k, x]) => [k, conecta(x)]));
     if (!a) return o;
     const i = a.match(/([^/]+)\.webp$/)[1], [w, h] = medidas[i];
-    assets.set(i, { _id: 'image-' + i, _type: 'sanity.imageAsset', url: `http://localhost:4477/img/${i}.webp`, originalFilename: i + '.webp', metadata: { dimensions: { width: w, height: h } } });
+    assets.set(i, { _id: 'image-' + i, _type: 'sanity.imageAsset', url: `http://localhost:4477/img/${i}.webp`, originalFilename: i.replace(/-f[0-9a-f]{7}$/, '') + '.webp', metadata: { dimensions: { width: w, height: h } } });
     return { ...o, asset: { _type: 'reference', _ref: 'image-' + i } };
   };
   const docs = fs.readFileSync(new URL('panel/carga-inicial.ndjson', raiz), 'utf8').trim().split('\n').map(l => conecta(JSON.parse(l)));

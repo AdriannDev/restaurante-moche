@@ -13,28 +13,29 @@
    "frase": [
     "Desde 2004 servimos en Lima la comida del norte: cabrito ",
     {
-     "i": "cabrito",
+     "i": "cabrito-fbf8bb6e",
      "pos": "70% 62%"
     },
     " con frejoles, arroz con pato ",
     {
-     "i": "pato",
+     "i": "pato-fff147e4",
      "pos": "50% 62%"
     },
     ", ceviche ",
     {
-     "i": "ceviche",
+     "i": "ceviche-f243627a",
      "pos": "50% 72%"
     },
     " y, cada lunes, shámbar ",
     {
-     "i": "shambar",
+     "i": "shambar-f0cafa56",
      "pos": "50% 58%"
     },
     "."
    ],
    "foto": {
-    "i": "chef",
+    "i": "chef-f4282406",
+    "pos": "50% 45%",
     "alt": "Cocinero de Moche con un plato servido"
    },
    "relato": "Carlos Arqueros es de Trujillo y en Lima no encontraba la comida de su tierra. Entonces la trajo. Empezó con un recreo campestre en Huachipa y puso en la cocina a mujeres del pueblo de Moche. De ellas viene el nombre, y la sazón que hoy se sirve en cuatro distritos.",
@@ -78,13 +79,14 @@
    "titulo": "Flameado al momento",
    "texto": "El lomo saltado pasa del fuego a tu mesa, con sus papas y su arroz.",
    "foto": {
-    "i": "fuego",
+    "i": "fuego-fa8e21d8",
+    "pos": "66% 60%",
     "alt": "Cocinero de Moche flameando una sartén"
    },
    "plato": {
-    "i": "lomo",
-    "alt": "Lomo saltado: un trozo de lomo en el tenedor, sobre la cebolla, el ají y las papas",
-    "pos": "54% 34%"
+    "i": "lomo-fe45d369",
+    "pos": "54% 34%",
+    "alt": "Lomo saltado: un trozo de lomo en el tenedor, sobre la cebolla, el ají y las papas"
    }
   },
   "postre": {
@@ -92,17 +94,20 @@
    "texto": "Y para un brindis. La algarrobina se prepara con el jarabe de algarrobo, el árbol del bosque seco norteño.",
    "fotos": [
     {
-     "i": "crema",
+     "i": "crema-f85b748c",
+     "pos": "50% 55%",
      "alt": "Caramelo cayendo sobre una crema volteada",
      "n": "Crema volteada"
     },
     {
-     "i": "tropical",
+     "i": "tropical-fa7ef640",
+     "pos": "50% 40%",
      "alt": "Copa del cóctel Tropical Moche",
      "n": "Tropical Moche"
     },
     {
-     "i": "algarrobina",
+     "i": "algarrobina-f6956855",
+     "pos": "50% 45%",
      "alt": "Copa de algarrobina",
      "n": "Algarrobina"
     }
@@ -112,9 +117,9 @@
    "titulo": "De Trujillo a Lima",
    "texto": "Elige tu local, mira cómo llegar y reserva por WhatsApp.",
    "foto": {
-    "i": "local",
-    "alt": "El equipo de Moche en la entrada del local de Miraflores",
-    "pos": "50% 30%"
+    "i": "local-f06c7774",
+    "pos": "50% 30%",
+    "alt": "El equipo de Moche en la entrada del local de Miraflores"
    }
   }
  },
@@ -126,9 +131,9 @@
   },
   "notaCarta": "Precios en soles. Cambian según el local: confírmalos al reservar.",
   "fotoLocales": {
-   "i": "local",
-   "alt": "El equipo de Moche en la entrada del local de Miraflores",
-   "pos": "50% 24%"
+   "i": "local-f06c7774",
+   "pos": "50% 24%",
+   "alt": "El equipo de Moche en la entrada del local de Miraflores"
   }
  },
  "banners": [],
@@ -146,7 +151,7 @@
    "tel": "908 855 116",
    "fijo": "01 504 2786",
    "wa": "51908855116",
-   "foto": "local"
+   "foto": "local-f06c7774"
   },
   {
    "id": "san-isidro",
@@ -232,7 +237,7 @@
        38
       ]
      ],
-     "i": "causa",
+     "i": "causa-fe24e7d2",
      "d": "Papa amarilla y palta. La de la foto lleva pulpo a la parrilla."
     },
     {
@@ -248,34 +253,34 @@
        59
       ]
      ],
-     "i": "corvina",
+     "i": "corvina-f54e9fa7",
      "d": "Pescado dorado sobre papa amarilla, con huevo, aceituna y su ceviche al lado."
     },
     {
      "id": "choncholi-de-pulpo",
      "n": "Choncholí de pulpo",
      "p": 45,
-     "i": "chonchocli",
+     "i": "chonchocli-fdae14b5",
      "d": "Pulpo a la brasa, papas doradas y choclo."
     },
     {
      "id": "coctel-de-langostinos",
      "n": "Cóctel de langostinos",
      "p": 49,
-     "i": "coctel",
+     "i": "coctel-f6182452",
      "d": "Langostinos crocantes servidos en copa."
     },
     {
      "id": "hueveras-fritas",
      "n": "Hueveras fritas",
      "p": 38,
-     "i": "huevera",
+     "i": "huevera-fb083ced",
      "d": "Con yuca, sarsa criolla y salsa de la casa."
     },
     {
      "id": "sangrecita",
      "n": "Sangrecita",
-     "i": "sangrecita",
+     "i": "sangrecita-f67e0bc8",
      "d": "Con yucas doradas y sarsa criolla."
     },
     {
@@ -367,13 +372,13 @@
        79
       ]
      ],
-     "i": "cevichehd",
+     "i": "cevichehd-f9efdf7e",
      "d": "Pescado fresco en limón, con cebolla roja, ají y culantro."
     },
     {
      "id": "ceviche-carretillero",
      "n": "Ceviche carretillero",
-     "i": "ceviche",
+     "i": "ceviche-f243627a",
      "d": "Con chicharrón encima, choclo y camote."
     },
     {
@@ -389,7 +394,7 @@
        79
       ]
      ],
-     "i": "tiradito",
+     "i": "tiradito-fe1e95a6",
      "d": "Láminas finas que se bañan en leche de tigre al servir."
     },
     {
@@ -413,7 +418,7 @@
        149
       ]
      ],
-     "i": "ronda",
+     "i": "ronda-f723864f",
      "d": "Ceviche, ceviche mixto y causa para compartir. La de 4 personas suma pulpo al olivo."
     },
     {
@@ -545,14 +550,14 @@
        25
       ]
      ],
-     "i": "shambar",
+     "i": "shambar-f0cafa56",
      "d": "Trigo, menestras y cerdo. La sopa de los lunes en Trujillo."
     },
     {
      "id": "chupe-de-langostinos",
      "n": "Chupe de langostinos",
      "p": 55,
-     "i": "chupe",
+     "i": "chupe-f7bd684d",
      "g": 1,
      "d": "Cremoso, con queso fresco, papa, choclo y huevo."
     },
@@ -560,7 +565,7 @@
      "id": "sopa-a-la-minuta",
      "n": "Sopa a la minuta",
      "p": 38,
-     "i": "minuta",
+     "i": "minuta-f59c8c8e",
      "d": "Lomo fino picado, fideo delgado y leche. Lista al momento."
     },
     {
@@ -630,7 +635,7 @@
        65
       ]
      ],
-     "i": "pato",
+     "i": "pato-fff147e4",
      "g": 1,
      "d": "Arroz verde de culantro, pato tierno y sarsa criolla."
     },
@@ -651,33 +656,33 @@
        65
       ]
      ],
-     "i": "cabrito",
+     "i": "cabrito-fbf8bb6e",
      "d": "Con frejoles, arroz y yuca."
     },
     {
      "id": "cuy-frito",
      "n": "Cuy frito",
      "p": 65,
-     "i": "cuyfrito",
+     "i": "cuyfrito-f647a7f8",
      "d": "Medio cuy de piel crocante, en ajiaco de papas."
     },
     {
      "id": "cuy-guisado",
      "n": "Cuy guisado",
      "p": 65,
-     "i": "cuyguisado",
+     "i": "cuyguisado-fb3b4bd1",
      "d": "Medio cuy en guiso espeso de papa amarilla, con arroz."
     },
     {
      "id": "cabrito-al-horno",
      "n": "Cabrito al horno",
-     "i": "cabritohorno",
+     "i": "cabritohorno-fafba928",
      "d": "Dorado al horno con papas."
     },
     {
      "id": "frito-trujillano",
      "n": "Frito trujillano",
-     "i": "frito",
+     "i": "frito-f64b432b",
      "d": "Chancho, yucas sancochadas y sarsa criolla. El desayuno de los domingos."
     },
     {
@@ -736,7 +741,7 @@
     {
      "id": "pulpo-a-la-parrilla",
      "n": "Pulpo a la parrilla",
-     "i": "pulpo",
+     "i": "pulpo-f2839305",
      "g": 1,
      "d": "Con vegetales salteados, en plancha caliente."
     },
@@ -744,7 +749,7 @@
      "id": "arroz-con-mariscos",
      "n": "Arroz con mariscos",
      "p": 59,
-     "i": "arrozmar",
+     "i": "arrozmar-f6dfafa4",
      "d": "Con pulpo, calamar y queso rallado."
     },
     {
@@ -760,21 +765,21 @@
        79
       ]
      ],
-     "i": "jalea",
+     "i": "jalea-fe9e3561",
      "d": "Pescado y mariscos crocantes, yuca y sarsa criolla."
     },
     {
      "id": "tacu-tacu-en-salsa-de-mariscos",
      "n": "Tacu tacu en salsa de mariscos",
      "p": 59,
-     "i": "tacutacu",
+     "i": "tacutacu-f4b1aede",
      "d": "Frejol y arroz dorados, bañados en salsa marinera."
     },
     {
      "id": "timbal-de-langostinos",
      "n": "Timbal de langostinos",
      "p": 59,
-     "i": "timbal",
+     "i": "timbal-f2ca20d0",
      "d": "Fettuccini con langostinos, gratinado con queso."
     },
     {
@@ -794,13 +799,13 @@
        55
       ]
      ],
-     "i": "chaufa",
+     "i": "chaufa-f377dc6e",
      "d": "Arroz al wok con cebolla china. El de la foto es de mariscos."
     },
     {
      "id": "filete-en-salsa-de-mariscos",
      "n": "Filete en salsa de mariscos",
-     "i": "filete",
+     "i": "filete-fea96fa6",
      "d": "Pescado con langostinos, vegetales y papas."
     },
     {
@@ -936,14 +941,14 @@
      "id": "lomo-saltado",
      "n": "Lomo saltado",
      "p": 65,
-     "i": "lomo",
+     "i": "lomo-fe45d369",
      "d": "Lomo fino flameado al momento, con papas y arroz."
     },
     {
      "id": "lomo-con-fettuccini-a-la-huancaina",
      "n": "Lomo con fettuccini a la huancaína",
      "p": 69,
-     "i": "lomohuanca",
+     "i": "lomohuanca-f5267872",
      "d": "Lomo fino y pasta en salsa huancaína."
     },
     {
@@ -1038,7 +1043,7 @@
      "id": "crema-volteada",
      "n": "Crema volteada",
      "p": 16,
-     "i": "crema",
+     "i": "crema-f85b748c",
      "d": "Bañada en caramelo."
     },
     {
@@ -1087,39 +1092,39 @@
    "id": "bar",
    "n": "Bar y bebidas",
    "corto": "Bar",
-   "nota": "Tomar bebidas alcohólicas en exceso es dañino.",
    "grupo": "Postres y bar",
+   "nota": "Tomar bebidas alcohólicas en exceso es dañino.",
    "platos": [
     {
      "id": "algarrobina",
      "n": "Algarrobina",
      "p": 25,
-     "i": "algarrobina",
+     "i": "algarrobina-f6956855",
      "d": "El cóctel cremoso del norte."
     },
     {
      "id": "pisco-sour",
      "n": "Pisco sour",
      "p": 23,
-     "i": "pisco",
+     "i": "pisco-f6d6a9bc",
      "d": "Con su espuma y sus gotas de amargo."
     },
     {
      "id": "tropical-moche",
      "n": "Tropical Moche",
-     "i": "tropical",
+     "i": "tropical-fa7ef640",
      "d": "El cóctel de la casa."
     },
     {
      "id": "moche-mule",
      "n": "Moche Mule",
-     "i": "cocteles",
+     "i": "cocteles-f582aa3f",
      "d": "Cóctel de la casa con anís y hierbabuena."
     },
     {
      "id": "beso-norteno",
      "n": "Beso Norteño",
-     "i": "cocteles",
+     "i": "cocteles-f582aa3f",
      "d": "Cóctel de la casa con anís."
     },
     {
@@ -1242,36 +1247,39 @@
   }
  ],
  "foco": {
-  "pato": "50% 62%",
-  "pulpo": "52% 46%",
-  "shambar": "48% 62%",
-  "chupe": "45% 54%",
-  "cabrito": "78% 56%",
-  "causa": "40% 60%",
-  "corvina": "50% 42%",
-  "minuta": "50% 40%",
-  "ceviche": "50% 68%",
-  "cevichehd": "50% 50%",
-  "tiradito": "60% 50%",
-  "ronda": "50% 62%",
-  "lomo": "50% 60%",
-  "lomohuanca": "40% 50%",
-  "arrozmar": "55% 50%",
-  "cuyfrito": "50% 60%",
-  "cuyguisado": "50% 60%",
-  "coctel": "50% 40%",
-  "tropical": "50% 40%",
-  "cocteles": "42% 50%",
-  "crema": "50% 55%",
-  "pisco": "50% 50%",
-  "algarrobina": "50% 45%",
-  "huevera": "50% 55%",
-  "chonchocli": "50% 55%",
-  "frito": "55% 45%",
-  "timbal": "50% 45%",
-  "sangrecita": "50% 55%",
-  "filete": "40% 60%",
-  "fuego": "66% 60%",
-  "chef": "50% 45%"
+  "causa-fe24e7d2": "40% 60%",
+  "corvina-f54e9fa7": "50% 42%",
+  "chonchocli-fdae14b5": "50% 55%",
+  "coctel-f6182452": "50% 40%",
+  "huevera-fb083ced": "50% 55%",
+  "sangrecita-f67e0bc8": "50% 55%",
+  "cevichehd-f9efdf7e": "50% 50%",
+  "ceviche-f243627a": "50% 68%",
+  "tiradito-fe1e95a6": "60% 50%",
+  "ronda-f723864f": "50% 62%",
+  "shambar-f0cafa56": "48% 62%",
+  "chupe-f7bd684d": "45% 54%",
+  "minuta-f59c8c8e": "50% 40%",
+  "pato-fff147e4": "50% 62%",
+  "cabrito-fbf8bb6e": "78% 56%",
+  "cuyfrito-f647a7f8": "50% 60%",
+  "cuyguisado-fb3b4bd1": "50% 60%",
+  "cabritohorno-fafba928": "50% 50%",
+  "frito-f64b432b": "55% 45%",
+  "pulpo-f2839305": "52% 46%",
+  "arrozmar-f6dfafa4": "55% 50%",
+  "jalea-fe9e3561": "50% 50%",
+  "tacutacu-f4b1aede": "50% 50%",
+  "timbal-f2ca20d0": "50% 45%",
+  "chaufa-f377dc6e": "50% 50%",
+  "filete-fea96fa6": "40% 60%",
+  "lomo-fe45d369": "50% 60%",
+  "lomohuanca-f5267872": "40% 50%",
+  "crema-f85b748c": "50% 55%",
+  "algarrobina-f6956855": "50% 45%",
+  "pisco-f6d6a9bc": "50% 50%",
+  "tropical-fa7ef640": "50% 40%",
+  "cocteles-f582aa3f": "42% 50%",
+  "fuego-fa8e21d8": "66% 60%"
  }
 }

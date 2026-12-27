@@ -13,8 +13,9 @@ const llano = c => JSON.parse(JSON.stringify(c, (k, v) => (k === 'pos' || k === 
 test('lo que se carga en Sanity vuelve igual a la web', async () => {
   const c = await trae();
   assert.deepEqual(llano(c), llano(guardado));
-  const foco = Object.fromEntries(Object.entries(c.foco).map(([k, v]) => [k.replace(/-f[0-9a-f]{7}$/, ''), v]));
-  for (const [k, v] of Object.entries(foco)) assert.equal(v, guardado.foco[k] ?? '50% 50%', k);
+  const sinMarca = f => Object.fromEntries(Object.entries(f).map(([k, v]) => [k.replace(/-f[0-9a-f]{7}$/, ''), v]));
+  const foco = sinMarca(c.foco);
+  assert.deepEqual(foco, sinMarca(guardado.foco));
   assert.equal(foco.fuego, '66% 60%');
   assert.equal(c.general.fotoLocales.pos, '50% 24%');
   assert.equal(c.inicio.locales.foto.pos, '50% 30%');
